@@ -173,6 +173,16 @@ body {
   color: var(--muted);
   line-height: 1.45;
 }
+/* 出处：作者行 + 页脚版权说明 */
+.card-by, .sheet-by, .mini-by, .dp-by { color: #bdb8ab; font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; }
+.card-by { margin-top: 8px; }
+.sheet-by { margin: -4px 0 8px; }
+.dp-by { font-size: 14px; margin: -2px 0 8px; }
+.mini-by { font-size: 12.5px; margin-top: 4px; }
+.site-foot { max-width: 520px; margin: 0 auto; padding: 4px 18px 20px; }
+.site-foot, .dp-rights { color: var(--muted); font-size: 12.5px; line-height: 1.65; }
+.dp-rights { padding: 0 2px 24px; }
+.site-foot a, .dp-rights a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 .sentinel { height: 1px; }
 .status {
