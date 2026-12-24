@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20",
+ "generated": "2026-11-24",
  "model": "Gemini 4 Neon",
  "upstream": {
   "repo": "https://github.com/cheercheung/awesome-gemini-4-neon-use-cases",
@@ -13,85 +13,91 @@
  },
  "schema": "回链=原帖 / 对象=作者 / 类型=雷达大类（动效·小游戏·资料）/ 子类 / 摘要=中文一句话 / 来源=收录自哪份索引；证据=演示·测评·榜单·集成·局限；出处=作者自述·官方演示·榜单方发布·工具方；成本=作者自报",
  "stats": {
-  "total": 105,
+  "total": 262,
   "by_sub": {
-   "3D 场景": 31,
-   "动态图形": 14,
-   "绘图与插画": 8,
-   "科普可视化": 10,
-   "游戏互动": 12,
-   "知识工作": 4,
-   "工程集成": 4,
-   "评测榜单": 22
+   "3D 场景": 79,
+   "动态图形": 47,
+   "绘图与插画": 13,
+   "科普可视化": 15,
+   "游戏互动": 21,
+   "知识工作": 13,
+   "工程集成": 27,
+   "评测榜单": 47
   },
   "by_cat": {
-   "小游戏": 12,
-   "资料": 30,
-   "动效": 63
+   "小游戏": 21,
+   "资料": 87,
+   "动效": 154
   },
   "by_evidence": {
-   "演示": 59,
-   "测评": 23,
-   "榜单": 16,
-   "集成": 4,
-   "局限": 3
+   "演示": 126,
+   "测评": 72,
+   "榜单": 32,
+   "集成": 20,
+   "局限": 7,
+   "教程": 5
   },
   "by_origin": {
-   "作者自述": 67,
+   "作者自述": 215,
+   "榜单方发布": 25,
    "官方演示": 18,
-   "榜单方发布": 17,
-   "工具方": 3
+   "工具方": 3,
+   "榜单方数据": 1
   },
-  "comparisons": 37,
-  "with_cost": 24,
-  "with_prompt": 2,
-  "need_decision": 6,
+  "comparisons": 102,
+  "with_cost": 36,
+  "with_prompt": 3,
+  "need_decision": 10,
   "by_author_top": [
    [
     "@SamuelAlbanie",
     9
    ],
    [
-    "@IndependentEco",
-    4
-   ],
-   [
-    "@Google",
-    3
-   ],
-   [
     "@HarshithLucky3",
-    3
-   ],
-   [
-    "@thtbee_",
-    3
+    8
    ],
    [
     "@chetaslua",
-    3
+    8
+   ],
+   [
+    "@thebuggeddev",
+    7
+   ],
+   [
+    "@ai_for_success",
+    5
+   ],
+   [
+    "@teddyaisi",
+    5
+   ],
+   [
+    "@thtbee_",
+    4
    ],
    [
     "@AdamHoltererer",
-    3
+    4
    ],
    [
-    "@notjazii",
-    3
+    "@DynamicWebPaige",
+    4
    ],
    [
-    "@ArtificialAnlys",
-    3
-   ],
-   [
-    "@GeokenAI",
-    2
+    "@IndependentEco",
+    4
    ]
   ],
   "dates": {
    "2026-11-18": 68,
    "2026-11-19": 28,
-   "2026-11-20": 9
+   "2026-11-20": 68,
+   "2026-11-21": 55,
+   "2026-11-22": 28,
+   "2026-11-23": 13,
+   "2026-11-24": 2
   }
  },
  "items": [
@@ -1249,6 +1255,1448 @@
    "票拟": null
   },
   {
+   "id": "x-2123654802626220217",
+   "no": 109,
+   "回链": "https://x.com/majidmanzarpour/status/2123654802626220217",
+   "对象": "@majidmanzarpour",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js TSL 程序化建模的怪兽",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-109-1-06e38f5f5820.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-109-1-6c6d98ed0242.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Model a procedural kaiju in Three.js",
+    "observation": "The creator attributes a procedural Three.js TSL creature to Neon and shares a video of its appearance.",
+    "notes": "The creator identifies the Three.js shading setup and posts the animated creature. The video shows the finished appearance."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123720793888829509",
+   "no": 114,
+   "回链": "https://x.com/mspd4100/status/2123720793888829509",
+   "对象": "@mspd4100",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Antigravity 里让 Neon 用代码搭 Blender 奇幻城市和龙，作者说跑了 11 小时",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": "约 11 小时",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-114-1-13091fab9c1f.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-114-1-c8affe5eeb9d.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Render a fantasy city and dragon in Blender",
+    "observation": "The creator reports using Neon in Antigravity to build and render a Blender scene in code. They identify the city and dragon and report an eleven-hour run.",
+    "notes": "The source shows the result of the Blender city and dragon scene. The creator reports its long run time under their own setup."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123725543421935630",
+   "no": 116,
+   "回链": "https://x.com/anxuanng/status/2123725543421935630",
+   "对象": "@anxuanng",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "红枫盆景动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-116-1-bb4fc08e7454.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-116-1-68111ee5c6ce.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate a red maple bonsai",
+    "observation": "The creator attributes the bonsai visualization to Neon and posts the resulting animation.",
+    "notes": "The clip shows the finished bonsai animation. The author credits Neon for making the scene."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123732898230755591",
+   "no": 118,
+   "回链": "https://x.com/lucian__03/status/2123732898230755591",
+   "对象": "@lucian__03",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Neon xhigh + Blender 渲染的雨夜大坝开闸放水",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-118-1-faeed3c97e90.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-118-1-e949de8cc6d1.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate a rainy dam scene in Blender",
+    "observation": "The creator reports using Neon at xhigh and Blender to render a nighttime scene of water emerging after a dam gate opens.",
+    "notes": "The source clip shows the released water and rainy scene. The author identifies Neon xhigh and the Blender render."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123749016928460873",
+   "no": 123,
+   "回链": "https://x.com/rootport/status/2123749016928460873",
+   "对象": "@rootport",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "经 Antigravity + Blender MCP 给漫画搭背景模型",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-123-1-69fb56b09f2d.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Model manga backgrounds through Blender MCP",
+    "observation": "The creator says they used Neon through Antigravity and Blender MCP to model manga backgrounds. Their attachment shows the Blender workspace and a model.",
+    "notes": "The creator credits the Antigravity and Blender MCP workflow for the manga background. The original shows the geometry in Blender."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123756243827486822",
+   "no": 127,
+   "回链": "https://x.com/mizugame_22/status/2123756243827486822",
+   "对象": "@mizugame_22",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "京都雨巷 Blender 三模型同题：作者记的迭代轮数为 37、29、25，Neon 在最下",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-127-1-8d5572ca8197.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-127-1-297dd4a15d79.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare rainy Kyoto alleys in Blender",
+    "observation": "The author gave three models one prompt and identifies the outputs from top to bottom. They report 37, 29 and 25 Blender revision cycles, with Neon last in the display.",
+    "notes": "The clip labels the three outputs in vertical order. The iteration counts reported by the author are specific to this Blender comparison."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123765421388234855",
+   "no": 131,
+   "回链": "https://x.com/karanC_12/status/2123765421388234855",
+   "对象": "@karanC_12",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "可交互手表配置器同题对 Opus 5.5：作者说 Neon 版有交互缺失或失灵",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-131-1-690e6caf50aa.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-131-1-c9df0cda7792.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two interactive watch configurators",
+    "observation": "The creator used a shared watch-configurator brief for Neon and Opus 5.5.",
+    "notes": "The clip labels the two results and the creator reports missing or broken interactions in the Neon result. Component counts and costs describe this run."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123772997328576587",
+   "no": 132,
+   "回链": "https://x.com/marcthecreatorr/status/2123772997328576587",
+   "对象": "@marcthecreatorr",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "体素龙与宝塔微缩场景同题对 Opus，不用素材，两边各有作者喜欢的地方",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-132-1-22f253d0078d.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-132-1-1cb05044d9d9.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare interactive voxel dragon dioramas",
+    "observation": "The author assigned Neon and Opus the same no-assets dragon and pagoda brief. They preferred different parts of the two resulting scenes.",
+    "notes": "The author assigned the same asset-free dragon and pagoda brief to Neon and Opus. The post reports different strengths in the two scenes."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123780898562986388",
+   "no": 133,
+   "回链": "https://x.com/ai_for_success/status/2123780898562986388",
+   "对象": "@ai_for_success",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "给维米尔的画加可移动光源，让平面画作投出方向阴影",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-133-1-ccffe7cefd7d.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-133-1-53f1359312b0.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Relight a flat painting interactively",
+    "observation": "The creator used Vermeer's painting to test whether a moving light could cast directional shadows in a flat-image presentation. The original video shows the result.",
+    "notes": "The original video captures movement of the light over the painting. It shows the effect of changing light direction on the displayed shadows."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123787634787098976",
+   "no": 135,
+   "回链": "https://x.com/ivanainai/status/2123787634787098976",
+   "对象": "@ivanainai",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "三个模型不用现成 3D 素材做车辆场景，作者附了估算成本",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-135-1-e1c037befdfe.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-135-1-520573442b93.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare three code-built vehicle scenes",
+    "observation": "The author presents three labeled vehicle-scene outputs produced without premade 3D assets and provides build-cost estimates.",
+    "notes": "The original labels the three outputs and identifies the no-premade-assets constraints. The cost amounts are estimates supplied by the creator."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123807667026264561",
+   "no": 137,
+   "回链": "https://x.com/FiniYang/status/2123807667026264561",
+   "对象": "@FiniYang",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "油画风 3D 世界同题对 Astra，作者报了各自耗时和笔触数",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-137-1-2b1ca2f87b39.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-137-1-bb92b945afc9.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two painterly 3D worlds",
+    "observation": "The creator publishes a side-by-side oil-painting-world comparison labeled Astra above and Neon below. They report different completion times and brushstroke counts for the runs.",
+    "notes": "The source identifies Astra above and Neon below. The posted timing and brushstroke counts come from the creator's comparison."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123809735401202001",
+   "no": 138,
+   "回链": "https://x.com/HarshithLucky3/status/2123809735401202001",
+   "对象": "@HarshithLucky3",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js 霓虹场景末尾按要求加一辆宝马 M4 CS",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-138-1-47630aa4d643.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-138-1-dd60068cfc4f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Add a car to a neon Three.js scene",
+    "observation": "The creator attributes a Three.js neon sequence to Neon and says they asked it to add a BMW M4 CS at the end.",
+    "notes": "The clip shows the updated scene and the BMW placed within it. The author documents adding the car as a later instruction."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123813583054414160",
+   "no": 139,
+   "回链": "https://x.com/HarshithLucky3/status/2123813583054414160",
+   "对象": "@HarshithLucky3",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Blender 角色多视角参考图",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-139-1-e3a8eb0d8ebc.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create a character reference in Blender",
+    "observation": "The creator credits Neon with building the displayed character in Blender. The original image shows the model from multiple views.",
+    "notes": "The attachment shows multiple views of the Blender character. The creator attributes the model to Neon."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123828049598611929",
+   "no": 143,
+   "回链": "https://x.com/Mr_Salio/status/2123828049598611929",
+   "对象": "@Mr_Salio",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "纯代码渲染的高山与高架桥",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-143-1-4ca5b794ae1d.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-143-1-01247a901cf2.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Render an alpine scene entirely in code",
+    "observation": "The creator credits Neon for drawing and animating the scene with code. The source video shows an alpine landscape and a viaduct.",
+    "notes": "The rendered scene includes the alpine landscape and viaduct. The author credits Neon for both drawing and animation code."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123842978925977909",
+   "no": 147,
+   "回链": "https://x.com/filicroval/status/2123842978925977909",
+   "对象": "@filicroval",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "不用外部素材的 Three.js / WebGL 电影感片段",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-147-1-130e24ca2112.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-147-1-619523d42513.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a procedural Three.js cinematic",
+    "observation": "The creator describes a WebGL cinematic made with Neon without external assets and shares the resulting clip.",
+    "notes": "The author identifies the scene as a procedural WebGL build without external assets. The media shows the resulting cinematic treatment."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123862930152460362",
+   "no": 150,
+   "回链": "https://x.com/HarshithLucky3/status/2123862930152460362",
+   "对象": "@HarshithLucky3",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Blender 十二段角色动作，排成网格展示",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-150-1-5bf5f0b4bb8c.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-150-1-9b37b516bd99.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Generate twelve character animations in Blender",
+    "observation": "The creator attributes twelve Blender animations to Neon and publishes the grid of actions.",
+    "notes": "The video shows a grid of generated character motions. The author identifies Blender and the twelve-animation scope."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123878763624857693",
+   "no": 152,
+   "回链": "https://x.com/eliadele/status/2123878763624857693",
+   "对象": "@eliadele",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "一句话「水上飞机在波拉波拉降落」，四模型做 Three.js 交互场景，记录在 OutputBench",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-152-1-cecb296db1d9.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-152-1-0699c6160306.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four seaplane landing scenes",
+    "observation": "The tester used one sentence about a seaplane landing near Bora Bora. The author credits Neon with an interactive Three.js scene and records the run on OutputBench.",
+    "notes": "The post names a shared landing scenario and links the testing context. The attached view lets readers inspect the resulting scene."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123884091221348830",
+   "no": 154,
+   "回链": "https://x.com/teddyaisi/status/2123884091221348830",
+   "对象": "@teddyaisi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "摩纳哥隧道出口黄昏场景 Three.js 同题：Neon 用了 55 分 44 秒",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": "Neon 55 分 44 秒",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-154-1-8c08634c295f.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-154-1-9160086c7475.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Monaco tunnel exits in Three.js",
+    "observation": "The author set the same twilight tunnel brief for both models and published a labeled comparison. The post reports 55 minutes and 44 seconds for Neon.",
+    "notes": "The creator labels both Three.js walkthroughs and reports their individual run times. The common brief sets the setting and twilight lighting."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123898746329071698",
+   "no": 159,
+   "回链": "https://x.com/SamgreyAi/status/2123898746329071698",
+   "对象": "@SamgreyAi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "夜间起飞三模型同题：作者说 Neon 那版太暗、飞机看不清",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-159-1-bc7acdd749ae.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-159-1-76cb2adcbe79.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare lighting in three night takeoff scenes",
+    "observation": "The creator used one night-takeoff brief and reports that Neon's scene was dark enough to obscure the plane. The original video shows multiple labeled outputs.",
+    "notes": "The attachment shows how lighting affects visibility in each scene. The author reports that the Neon plane was difficult to see under this brief."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123911052832190818",
+   "no": 162,
+   "回链": "https://x.com/maxt3chno/status/2123911052832190818",
+   "对象": "@maxt3chno",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Blender MCP 做锤子三模型同题，无参考、无搜索、无素材：Neon 19 分钟",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": "Neon 19 分钟",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-162-1-22bc25d26fbc.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-162-1-7693de561db9.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Blender MCP outputs from one blind brief",
+    "observation": "The creator gave three models a simple hammer brief without image references, web search or assets. They report 19 minutes for Neon and share the outputs.",
+    "notes": "The author compares duration and reported usage under the same no-reference brief. The image or clip shows the resulting Blender objects."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123919916244128036",
+   "no": 163,
+   "回链": "https://x.com/scottstts/status/2123919916244128036",
+   "对象": "@scottstts",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Blender 里反复迭代的兰博基尼模型",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": "约 2 小时",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-163-1-e6bf72104971.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-163-1-7734196d1ca6.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a Lamborghini in Blender through iteration",
+    "observation": "The creator credits Neon with a Blender car model built over repeated iterations.",
+    "notes": "The original shows the model inside Blender. The creator reports roughly two hours for that workflow."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123921248191479993",
+   "no": 164,
+   "回链": "https://x.com/ZryMiller/status/2123921248191479993",
+   "对象": "@ZryMiller",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "摩托车细节渲染同题对 Fable 5.2（都是 xhigh）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-164-1-f4b1a2ced69c.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-164-1-8d800cc8674a.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare detailed motorcycle model renders",
+    "observation": "The creator publishes side-by-side motorcycle renders labeled Neon xhigh and Fable 5.2 xhigh.",
+    "notes": "The creator gives separate timings and cost figures for the shown runs. The attachment shows the resulting model renders."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123950255389749729",
+   "no": 170,
+   "回链": "https://x.com/KanaWorks_AI/status/2123950255389749729",
+   "对象": "@KanaWorks_AI",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Blender 5.3 场景让 Neon 跑了一整夜",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": "跑了一整夜",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-170-1-f45a02be80a1.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-170-1-99360ff2dd50.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Render an overnight Blender scene",
+    "observation": "The creator credits Neon with building a scene in Blender 5.3 and posts the rendered output. The reported workflow was left running overnight.",
+    "notes": "The original render is the evidence for the Blender result. Runtime and supervision are described by the creator for this project."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123967133084516858",
+   "no": 172,
+   "回链": "https://x.com/JamesMalsawm/status/2123967133084516858",
+   "对象": "@JamesMalsawm",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "同一提示词的场景对 Opus，两边配色不同",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-172-1-3fd75fdb0851.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-172-1-3fd237b363b0.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two scene builds from one prompt",
+    "observation": "The creator says the two scenes use the same prompt with different colors and publishes labeled Neon and Opus output.",
+    "notes": "The author reports using one scene prompt with different colors. Treat color as a visible difference along with the models' interpretations."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123993556419264532",
+   "no": 174,
+   "回链": "https://x.com/teddyaisi/status/2123993556419264532",
+   "对象": "@teddyaisi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js 哥特教堂 20 秒漫游到彩窗，同题对 Astra",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-174-1-299bed6ec042.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-174-1-556584bdda3f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Gothic cathedral walkthroughs in Three.js",
+    "observation": "The author requested the same 20-second walk toward a stained-glass window. The video identifies Astra above and Neon below.",
+    "notes": "The creator labels the upper and lower outputs. The task fixes the destination and playback duration for the two walkthroughs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124001055939891411",
+   "no": 176,
+   "回链": "https://x.com/abhinavflac/status/2124001055939891411",
+   "对象": "@abhinavflac",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "照一张照片用代码渲染猫与彩色玻璃场景，背景音也是程序生成，不导入素材",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-176-1-fac673484965.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-176-1-c6d6da01fdde.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create an interactive stained-glass scene",
+    "observation": "The creator reports one photo reference, procedural web audio and a code-rendered cat and stained-glass scene without imported assets.",
+    "notes": "The creator credits the photo as a reference and reports generating the scene geometry and audio procedurally. The original shows the result."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124033700350525497",
+   "no": 180,
+   "回链": "https://x.com/thebuggeddev/status/2124033700350525497",
+   "对象": "@thebuggeddev",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "可交互的程序化樱花：枝条程序生成，花瓣随风脱落",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-180-1-24dc153c8f53.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-180-1-34434d7bbd8e.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build an interactive procedural cherry-blossom scene",
+    "observation": "The creator credits Neon with an interactive cherry-blossom site with procedurally generated branches and detachable petals.",
+    "notes": "The original clip shows the blossom geometry and simulated wind. The measurements describe the published example."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124042263512904187",
+   "no": 186,
+   "回链": "https://x.com/niramayo2096/status/2124042263512904187",
+   "对象": "@niramayo2096",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "一张图转成雨夜霓虹电子零件街的 Three.js 场景（参考图出自 ChatGPT、配乐出自 Suno）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-186-1-ebf8f615af74.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-186-1-49a8afa32037.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a neon-lit electronics district in Three.js",
+    "observation": "The creator used Neon to turn one image into a fictional rainy electronics district with a scripted camera.",
+    "notes": "The author identifies Three.js for rendering, ChatGPT for the reference image and Suno for the music. The clip shows the code-built scene."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124109788883853698",
+   "no": 192,
+   "回链": "https://x.com/thebuggeddev/status/2124109788883853698",
+   "对象": "@thebuggeddev",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "可交互海上微缩景观同题对 Opus 5.5",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-192-1-72361365787b.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-192-1-f857f4c4c848.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two interactive ocean diorama builds",
+    "observation": "The creator reports running the same task with Neon and Opus 5.5.",
+    "notes": "The clip shows the two produced dioramas, including a tree and elevated structure in an ocean scene."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124122272440951080",
+   "no": 195,
+   "回链": "https://x.com/maxt3chno/status/2124122272440951080",
+   "对象": "@maxt3chno",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js 吉普车复用旧提示词同题：Neon High 45 分钟",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": "Neon High 45 分钟",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-195-1-b043ad346c1f.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-195-1-d8995fa4ad08.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Jeep models from a shared Three.js prompt",
+    "observation": "The creator reports reusing an earlier Jeep prompt and publishes a side-by-side comparison. They recorded 45 minutes for the Neon High run.",
+    "notes": "The comparison presents the finished models with labels. Keep the earlier brief and this run's elapsed time together when reading the result."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124141602629439754",
+   "no": 200,
+   "回链": "https://x.com/DrstaOne/status/2124141602629439754",
+   "对象": "@DrstaOne",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "浏览器里可旋转查看的香蕉体素模型",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-200-1-f27b8f50fc90.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-200-1-8229b8e32f2f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Showcase a voxel model in a browser scene",
+    "observation": "The creator credits Neon for a voxel-model demo. The video shows a banana-shaped voxel object and its interactive presentation controls.",
+    "notes": "The author shares the resulting visualization. The exact prompt and production steps are not shown."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124160079398314141",
+   "no": 206,
+   "回链": "https://x.com/nemumusitocha/status/2124160079398314141",
+   "对象": "@nemumusitocha",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "分工搭景：Neon 出场景框架，Claude Mythos 5.2 细化细节和动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-206-1-62c30412688a.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-206-1-c5b50ac39e35.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Split scene construction and animation between models",
+    "observation": "The creator says Neon handled the broad scene setup while Claude Mythos 5.2 refined details and motion. The video shows the resulting scene.",
+    "notes": "The division of work is explicitly attributed by the creator. The resulting clip demonstrates combined scene and animation output."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124190810900140286",
+   "no": 211,
+   "回链": "https://x.com/teddyaisi/status/2124190810900140286",
+   "对象": "@teddyaisi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js 威尼斯贡多拉 20 秒日落航程，同题对 Astra",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-211-1-422ac975b76b.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-211-1-174a20462ed7.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Three.js gondola ride walkthroughs",
+    "observation": "The creator asked Astra and Neon for the same twenty-second sunset gondola trip under a Venetian bridge.",
+    "notes": "The video labels and synchronizes the two routes onto the Grand Canal. The caption reports elapsed generation times and costs for both runs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124203254011854973",
+   "no": 213,
+   "回链": "https://x.com/Bhavani_00007/status/2124203254011854973",
+   "对象": "@Bhavani_00007",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js 埃菲尔铁塔四模型同题（Neon / Astra / Sol / Opus）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-213-1-174020bf0c57.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-213-1-ee11cc01b612.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four Three.js Eiffel Tower models",
+    "observation": "The creator asked Neon, Astra, Sol and Opus to build the Eiffel Tower in Three.js.",
+    "notes": "The original video shows the results together. The post describes the particular build test and invites viewers to assess the outputs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124205275272097970",
+   "no": 214,
+   "回链": "https://x.com/HarshithLucky3/status/2124205275272097970",
+   "对象": "@HarshithLucky3",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "发动机可视化对自家 Gemini 3.7 Flash（都是 High），引擎音效出自 Neon",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-214-1-2c9a3ecfc799.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-214-1-ffd6e1923276.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare engine animations from two Gemini versions",
+    "observation": "The creator compares Gemini 4 Neon High and Gemini 3.7 Flash High in Antigravity on engine visualization.",
+    "notes": "The original video labels the two results. The creator attributes the engine sound in the comparison to Neon."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124212957332799933",
+   "no": 215,
+   "回链": "https://x.com/studio_yebisu/status/2124212957332799933",
+   "对象": "@studio_yebisu",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "分层精灵拼出的伪 3D 体素场景，相机转动时有体积感",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-215-1-e6726fb3bbd6.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-215-1-d0a6a4368033.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Make pseudo-3D voxel sprites for the browser",
+    "observation": "The creator describes combining flat sprite layers so the scene looks volumetric as the camera turns. The demonstration shows the technique with a browser interface.",
+    "notes": "The clip shows a camera moving around the sprite-based scene. The author presents layered flat elements as the mechanism behind the volume illusion."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124238419140444661",
+   "no": 216,
+   "回链": "https://x.com/EnvolDev/status/2124238419140444661",
+   "对象": "@EnvolDev",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Alpine Gold 四模型同题：Neon 用了一个半小时、11.84 美元",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": "Neon 1 小时 31 分 11 秒 · 11.84 美元",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-216-1-b373fcaeaef5.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-216-1-089c1cb26acd.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four Alpine Gold scene builds",
+    "observation": "The comparison uses a shared Alpine Gold prompt and labels four outputs. The author reports Neon taking 1 hour 31 minutes and 11 seconds and costing $11.84 in that test.",
+    "notes": "The labels and runtime in the clip describe one Alpine Gold comparison. Compare the visible motion and scene organization before using its cost figures."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124273127614017837",
+   "no": 219,
+   "回链": "https://x.com/ivanainai/status/2124273127614017837",
+   "对象": "@ivanainai",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "挖掘机和卡车施工场景对 Opus 5.5，设置是否一致没交代",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-219-1-340c55caaee6.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-219-1-5dabf3de2232.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two animated excavator scenes",
+    "observation": "The original video labels a Neon construction scene and an Opus 5.5 construction scene.",
+    "notes": "The models' rendered excavators and trucks are visible side by side. The post gives insufficient detail to infer shared settings."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124313664790671814",
+   "no": 223,
+   "回链": "https://x.com/HarshithLucky3/status/2124313664790671814",
+   "对象": "@HarshithLucky3",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Bugatti Chiron W16 发动机霓虹可视化（Antigravity，Neon High）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-223-1-7dc0da961dd8.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-223-1-0f69dc8a5571.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate a W16 engine in Antigravity",
+    "observation": "The creator identifies Neon High in Antigravity for a Bugatti Chiron W16 visualization.",
+    "notes": "The original video shows the moving engine assembly under neon lighting."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124353151646200097",
+   "no": 228,
+   "回链": "https://x.com/teddyaisi/status/2124353151646200097",
+   "对象": "@teddyaisi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "Three.js 巴洛克图书馆 20 秒漫游，同题对 Astra",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-228-1-1f13fcf905f2.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-228-1-2aa76da8bbd0.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two Three.js library walkthroughs",
+    "observation": "The creator gave Astra and Neon the same brief for a grand Baroque library.",
+    "notes": "The synchronized clip labels Astra above Neon. Both timing and cost figures come from the author's run."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124387668461236268",
+   "no": 234,
+   "回链": "https://x.com/thebuggeddev/status/2124387668461236268",
+   "对象": "@thebuggeddev",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "一幅水彩瞭望塔转成 WebGPU 交互场景，同题对 Carbon",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-234-1-49bef4fc01c7.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-234-1-26a170aa0e64.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Turn a watercolor lookout into a WebGPU scene",
+    "observation": "The creator gave Neon and Carbon the same watercolor illustration and WebGPU lookout-tower brief.",
+    "notes": "The video labels Neon on the right and shows the two interactive monograph outputs side by side."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124465319087308918",
+   "no": 240,
+   "回链": "https://x.com/kinderlayer/status/2124465319087308918",
+   "对象": "@kinderlayer",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "运转中的发动机剖面动画，四模型同题",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-240-1-ceec44a1212a.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-240-1-18c6e9ce30c8.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four engine cross-section animations",
+    "observation": "The creator gave four models one brief for a firing engine in cross-section.",
+    "notes": "The original comparison labels the four outputs and shows separate treatments of pistons, gears, and fuel."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124470064422527151",
+   "no": 241,
+   "回链": "https://x.com/fe_yukichi/status/2124470064422527151",
+   "对象": "@fe_yukichi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "一条提示在 Blender 做出低多边形角色基础网格，约 4,800 个三角面（提示词在回复里）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "教程",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-241-1-cb267d3ea061.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-241-1-1487bbbb7c98.mp4",
+   "media_count": 3,
+   "thumb": true,
+   "supporting_urls": [
+    "https://x.com/fe_yukichi/status/2124470794327843162"
+   ],
+   "upstream": {
+    "title": "Build a low-poly character base mesh",
+    "observation": "The creator credits Gemini 4 Neon and Blender for a one-prompt character base mesh and reports about 4,800 triangles.",
+    "notes": "The original post shows front and side geometry and the Blender mesh. The author shares their full Japanese input in a reply and describes it as a starting point."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124582261374742710",
+   "no": 247,
+   "回链": "https://x.com/majidmanzarpour/status/2124582261374742710",
+   "对象": "@majidmanzarpour",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "照 Tesla Optimus Gen 2 参考照片在 Blender 拆成 145 个绑好骨骼的零件，再和照片并排核对",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-247-1-aacac143c86e.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-247-1-c0babc1e04a7.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Reconstruct a rigged robot from reference photos",
+    "observation": "The video shows a staged assembly and a final sweep between the model and a reference image.",
+    "notes": "The author reports that Neon in Antigravity used Tesla Optimus Gen 2 reference photos to create 145 rigged parts and review the renders."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124760560445030409",
+   "no": 252,
+   "回链": "https://x.com/SPAC89/status/2124760560445030409",
+   "对象": "@SPAC89",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "机械圆环展开的 3D 动画四模型同题（GLM-5.4 Max / Neon Extra / Fable 5.2 High / Opus 5.5 xhigh）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-252-1-70135862cc61.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-252-1-87957df8ab6f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four models on a 3D ring animation",
+    "observation": "The source places four labeled 3D interpretations side by side as their rings open.",
+    "notes": "The video labels the outputs GLM-5.4 Max, Gemini 4 Neon Extra, Claude Fable 5.2 High, and Claude Opus 5.5 xhigh. The author's ranking applies to this demonstration."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124849481351069716",
+   "no": 253,
+   "回链": "https://x.com/_ryu15_/status/2124849481351069716",
+   "对象": "@_ryu15_",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "叠层精灵做的伪 3D 像素鲨鱼，再加上动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-253-1-c95d1897f87e.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-253-1-63b3f3b519b3.mp4",
+   "media_count": 2,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate a faux-3D character with stacked sprites",
+    "observation": "The video shows a pixel-art shark rotating above a platform, while the attached still shows a plush-shark reference.",
+    "notes": "The author used Neon for a sprite-stacking experiment followed by animation."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124872477985644633",
+   "no": 254,
+   "回链": "https://x.com/shridharathi/status/2124872477985644633",
+   "对象": "@shridharathi",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "用 /swarm 多代理在 Blender 重建墨西哥城街道",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-254-1-b114da88788b.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-254-1-a4145e350c6d.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Recreate a Mexico City street in Blender",
+    "observation": "The clip shows a daylight street scene with vehicles, storefronts and signs.",
+    "notes": "The author reports using the /swarm command with Gemini 4 Neon to recreate Mexico City in Blender."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124916161083314420",
+   "no": 256,
+   "回链": "https://x.com/thebuggeddev/status/2124916161083314420",
+   "对象": "@thebuggeddev",
+   "类型": "动效",
+   "子类": "3D 场景",
+   "摘要": "随滚动折叠的折纸轮播：八种造型，XPBD 折纸物理加自写 WebGPU 着色器",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-256-1-8e764746331c.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-256-1-5157d5aaf49f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build an origami carousel that folds on scroll",
+    "observation": "The demo shows flat sheets folding into shapes such as a boat, butterfly and whale as the carousel moves.",
+    "notes": "The author credits Neon with eight sculptures and describes using XPBD folding physics and custom WebGPU shaders."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
    "id": "x-2123161354496557071",
    "no": 11,
    "回链": "https://x.com/xiangning0/status/2123161354496557071",
@@ -1641,6 +3089,998 @@
    "票拟": "收录，摘要里已写明归属不清"
   },
   {
+   "id": "x-2123653501616320961",
+   "no": 108,
+   "回链": "https://x.com/alexanderchen/status/2123653501616320961",
+   "对象": "@alexanderchen",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "自行车动画配同步滑音的声画实验",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-108-1-09d488ebf67c.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-108-1-6771e5e897fa.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate bicycles with synchronized glissando",
+    "observation": "The creator attributes an audiovisual bicycle experiment to Neon and posts the clip with sound.",
+    "notes": "The original clip pairs bicycle motion with glissando. The source credits Neon for the audiovisual experiment."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123690116296372624",
+   "no": 112,
+   "回链": "https://x.com/ann_nnng/status/2123690116296372624",
+   "对象": "@ann_nnng",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "用 JavaScript 写的 IPO 科普动效短片",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-112-1-d7c6529c4f69.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-112-1-248cf18556a4.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create an IPO explainer in JavaScript",
+    "observation": "The creator asked Neon to make a motion explainer and says the result is written in JavaScript. The original clip shows part of the sequence.",
+    "notes": "The original clip shows a portion of the generated motion graphic. The source identifies the task and JavaScript implementation."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123702323692380671",
+   "no": 113,
+   "回链": "https://x.com/RainG999/status/2123702323692380671",
+   "对象": "@RainG999",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "Neon 多代理协作做的打鼓动画，开头有脚部特写",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-113-1-68e65a603aee.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-113-1-5355fdb1bce1.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a drumming animation with a Neon swarm",
+    "observation": "The creator credits a multi-agent Neon workflow for the original animation, with a close-up shot of drumming footwork at around four seconds.",
+    "notes": "The clip includes a close-up of the drummer's feet early in the animation. The author attributes the work to a Neon swarm."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123726068712706176",
+   "no": 117,
+   "回链": "https://x.com/wenwen11703261/status/2123726068712706176",
+   "对象": "@wenwen11703261",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "改写别人的提示词做的个人动画短片",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-117-1-e18f2f687dc7.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-117-1-d0d7f68574da.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Make a personal motion clip from a prompt",
+    "observation": "The creator credits Neon with a personal video and says they adapted another creator's prompt. The post includes the resulting clip.",
+    "notes": "The creator states that the original prompt was adapted and credits Neon for the attachment. The clip shows the output of that adaptation."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123745410405831123",
+   "no": 122,
+   "回链": "https://x.com/hqmank/status/2123745410405831123",
+   "对象": "@hqmank",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "给一个开源项目做 20 秒动效介绍，作者直接用了第一版",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-122-1-7587fa343b00.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-122-1-7cf664de112d.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create a short project explainer in motion graphics",
+    "observation": "The creator asked Neon for a 20-second motion-graphics clip about an open-source project and reports using the first result. The post includes the request and video.",
+    "notes": "The original post gives the brief and shows the first result. The example ties the chosen runtime to the open-source project being explained."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123749364963426674",
+   "no": 124,
+   "回链": "https://x.com/viktoroddy/status/2123749364963426674",
+   "对象": "@viktoroddy",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "12 分钟录屏：从头做一个带动画的网站",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "教程",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-124-1-31224659e289.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-124-1-fbaac8aa35d6.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Record a complete animated website build",
+    "observation": "The creator credits Neon for the animated site and shares a 12-minute process recording.",
+    "notes": "The 12-minute recording shows the website build process. The creator credits Neon and provides the result as an example of the workflow."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123756402879631565",
+   "no": 128,
+   "回链": "https://x.com/lemomo_ai/status/2123756402879631565",
+   "对象": "@lemomo_ai",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "同一句提示做出的四版陶窑烧制效果动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-128-1-4ce0c0ac5a03.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-128-1-3bf6f9cb050f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four ceramic-firing animations",
+    "observation": "The creator used one prompt about effects from kiln firing and published four distinct animated interpretations.",
+    "notes": "The creator provides four animated depictions of the same firing effects. Use the labels to tie visual differences back to their model outputs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123816445180088544",
+   "no": 140,
+   "回链": "https://x.com/AIMind_Ai/status/2123816445180088544",
+   "对象": "@AIMind_Ai",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "草莓动画四模型同题（Neon / Carbon / Fable 5.2 / Opus 5.5），看水果能否全程保持",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-140-1-c560c3d3f255.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-140-1-b4c69ccb7471.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four strawberry animation outputs",
+    "observation": "The author gives Neon, Carbon, Fable 5.2 and Opus 5.5 a shared brief for an animated strawberry.",
+    "notes": "The four labeled outputs visibly differ in their fruit and surroundings. The author reports effort settings and estimated costs for the runs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123831991061840145",
+   "no": 144,
+   "回链": "https://x.com/chetaslua/status/2123831991061840145",
+   "对象": "@chetaslua",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "ASCII 鹈鹕骑车，另设一个评审代理看画面再改",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-144-1-5cd6f4e87199.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-144-1-8315e85c1e75.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate an ASCII cyclist with agent feedback",
+    "observation": "The creator credits Neon for an ASCII pelican cycling animation and describes using a separate critic to review the visuals.",
+    "notes": "The creator describes using a critic alongside Neon. The original clip shows the animated cyclist represented in text."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123832990598045903",
+   "no": 145,
+   "回链": "https://x.com/DanielZambrini/status/2123832990598045903",
+   "对象": "@DanielZambrini",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "同一个松鼠视角动画：多代理对单代理，作者更喜欢单代理版",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-145-1-2f1bbc10a111.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-145-1-b4b90886d367.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare a Neon swarm and single agent",
+    "observation": "The author compares swarm and single-agent approaches on the same squirrel-perspective animation, reporting a preference for the single agent in that test.",
+    "notes": "The author evaluates the two agent setups on one animation brief. Their preference applies to the displayed outputs and their test conditions."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123889278501495127",
+   "no": 155,
+   "回链": "https://x.com/jony_palino/status/2123889278501495127",
+   "对象": "@jony_palino",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "日落骑车四模型同题（Neon / Fable 5.2 / Sol / DeepSeek V4.1 Flash），设置未必一致",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-155-1-c43c4d2e3c43.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-155-1-3d8d70616e52.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four sunset cycling animations",
+    "observation": "The creator shows cycling scenes attributed to Neon, Fable 5.2, Sol, and DeepSeek V4.1 Flash.",
+    "notes": "The original clip labels the four animated results. The post documents a specific comparison without specifying identical run settings."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123891957529510012",
+   "no": 156,
+   "回链": "https://x.com/DanielZambrini/status/2123891957529510012",
+   "对象": "@DanielZambrini",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "30 秒纯代码松鼠视角短片：Neon / Astra / Fable 同题",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-156-1-5f3aca1ce926.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-156-1-fae523eef096.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare three procedural squirrel-perspective films",
+    "observation": "The creator used a shared 30-second brief and specified code-only output. The video shows results attributed to Neon, Astra and Fable.",
+    "notes": "The post identifies the same code-only brief for three models. Its video allows comparison of movement and shot construction across the labeled outputs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123948163539329148",
+   "no": 169,
+   "回链": "https://x.com/liu8in/status/2123948163539329148",
+   "对象": "@liu8in",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "AI Studio 里让 Neon 做模型发布短片，第一版直接放出",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-169-1-63ff63cc9554.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-169-1-5a7a870bc691.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create a model launch clip in AI Studio",
+    "observation": "The creator reports asking Neon to make a debut video in AI Studio and shares their first generated sequence.",
+    "notes": "The creator presents the clip as their first result from the brief in AI Studio. The example records the initial generated sequence."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123978932336881882",
+   "no": 173,
+   "回链": "https://x.com/likka_ailive/status/2123978932336881882",
+   "对象": "@likka_ailive",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "Neon + Antigravity + OpenMotion 做的 60 秒概念预告片，画面全靠代码，音乐另混",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-173-1-8d3ee500229f.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-173-1-743b25bb0fcd.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Produce a code-generated concept trailer",
+    "observation": "The creator uses Neon, Antigravity and OpenMotion for a 60-second concept film. They describe code-based scene construction and separate open-source music mixing.",
+    "notes": "The creator identifies the tools used in the visual workflow and reports mixing open-source music separately. The clip is presented as an independent concept film."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124005847655125400",
+   "no": 177,
+   "回链": "https://x.com/bangbuilds/status/2124005847655125400",
+   "对象": "@bangbuilds",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "雨天窗台小猫：四模型各一次生成 HTML 动画、不重试",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-177-1-cb04b35cf781.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-177-1-5a940614e1d4.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four one-shot HTML animations",
+    "observation": "The author gave four models one prompt about a cat on a rainy windowsill. Each model generated one output without revisions or retries.",
+    "notes": "View the four outputs under the author's single-attempt constraint. The video shows the competing interpretations of the same rainy-windowsill brief."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124036193776263671",
+   "no": 181,
+   "回链": "https://x.com/ogabezim/status/2124036193776263671",
+   "对象": "@ogabezim",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "竖屏产品动效：手机界面、动态文字和高对比绿底",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-181-1-a2ecdbad56b2.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-181-1-0fa3c92f6742.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create a vertical product motion graphic",
+    "observation": "The creator credits Neon with an initial motion-design test.",
+    "notes": "The video combines a phone interface mockup with animated text and a high-contrast green background. The creator describes the test setup in the post."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124040952658682263",
+   "no": 184,
+   "回链": "https://x.com/pankajkumar_dev/status/2124040952658682263",
+   "对象": "@pankajkumar_dev",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "动效转场加音效：作者说画面用 Neon 的，音效更喜欢 Claude 的",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-184-1-86891b989575.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-184-1-92892fee2e04.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare motion transitions and audio choices",
+    "observation": "The creator shows a Neon motion-design output and reports preferring Claude's sound effects. The visual and audio judgments are the author's observations.",
+    "notes": "The author's comparison distinguishes transitions from sound design. The original media is evidence for the Neon output and the preference is the author's assessment."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124074648266535253",
+   "no": 187,
+   "回链": "https://x.com/noclipepe/status/2124074648266535253",
+   "对象": "@noclipepe",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "虚构游戏角色的草图界面同题对 Fable",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": "Neon 21 分钟 · Fable 27 分钟",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-187-1-65794f737a1b.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-187-1-51123c7e0e4d.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare fictional character sketch interfaces",
+    "observation": "The creator asks Neon and Fable to build sketch interfaces around a fictional game character. The source reports 21 minutes for Neon and 27 for Fable.",
+    "notes": "The creator reports 21 minutes for Neon and 27 for Fable for the selected character brief. The clip presents the two approaches to the sketch interface."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124080629642154476",
+   "no": 188,
+   "回链": "https://x.com/csaba_kissi/status/2124080629642154476",
+   "对象": "@csaba_kissi",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "一组页面区块和界面组件的迭代版本",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-188-1-934dceb92441.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-188-1-e34e22429fe4.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Iterate on page blocks and interface components",
+    "observation": "The developer posts a Neon-generated block-element series with visible component variations. Related clips show later iterations of the same work.",
+    "notes": "The post shows a series of related block elements and their interactions. Later clips are iterations on that same interface."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124110586753482802",
+   "no": 193,
+   "回链": "https://x.com/guilippert_v4/status/2124110586753482802",
+   "对象": "@guilippert_v4",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "网站改版六模型同题（high 档、不加技能），作者列了耗时和费用，Neon 只给下限",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-193-1-99e1c89f24f0.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare website redesigns from six models",
+    "observation": "The author used the same redesign request at high effort without additional skills. The source reports timing and cost per run, including a lower-bound cost for Neon.",
+    "notes": "The reported costs and times belong to this six-model redesign comparison. The chart presents a lower bound for the Neon cost."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124131369076887639",
+   "no": 196,
+   "回链": "https://x.com/csaba_kissi/status/2124131369076887639",
+   "对象": "@csaba_kissi",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "界面设计三模型对比（Opus 5.5 / Sol / Neon），没有统一的生成配置",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-196-1-1b9b7d84fabd.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-196-1-29b7d822288e.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare interface treatments from three models",
+    "observation": "The creator reports reviewing user interface designs associated with Opus 5.5, Sol and Gemini 4 Neon.",
+    "notes": "The clip shows the design details that inform the author's qualitative judgment. The post does not specify a controlled generation configuration."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124131378770182389",
+   "no": 197,
+   "回链": "https://x.com/chetaslua/status/2124131378770182389",
+   "对象": "@chetaslua",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "画面、音乐和人声全用代码写（不用库、素材或 TTS）的唱歌场景",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-197-1-1888ae3cd2cf.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-197-1-213fbfb6cae0.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Create a singing scene with procedural code",
+    "observation": "The source reports asking Neon to write visuals, music and voice in code without external libraries, assets or TTS. The creator presents the result as one experiment.",
+    "notes": "The video combines rendered visuals with the song. The library and asset restrictions are the creator's stated conditions."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124132471046606916",
+   "no": 198,
+   "回链": "https://x.com/leaf_sanren/status/2124132471046606916",
+   "对象": "@leaf_sanren",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "Neon 处理首尾帧和剪辑，把 Seedance 2.5 Flash、Omni 1.2 Flash 生成的片段串起来",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-198-1-3fd9cb6977d0.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-198-1-8f18177543e8.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Combine generated clips through endpoint-frame edits",
+    "observation": "The author describes using Neon to handle first and last frames and editing in a longer video workflow.",
+    "notes": "The clip compares outputs from Seedance 2.5 Flash and Omni 1.2 Flash. The creator credits Neon for the assembly work in the broader process."
+   },
+   "需要拍板": "画面由视频模型生成，Neon 只负责首尾帧衔接和剪辑，算不算 Neon 的用例",
+   "票拟": "同 #5：收录，归动态图形"
+  },
+  {
+   "id": "x-2124142635808084445",
+   "no": 201,
+   "回链": "https://x.com/blueemi99/status/2124142635808084445",
+   "对象": "@blueemi99",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "把发布博客里的配图做成逐个亮起的霓虹灯动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-201-1-8a321a8314f2.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-201-1-de28701f4a50.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate a launch image as a neon sign",
+    "observation": "The creator says they asked Neon to animate an image from the model launch blog.",
+    "notes": "The video shows the logo and words lighting up like a neon sign. The post shares the custom animation with creator-reported input attribution."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124148150525128836",
+   "no": 203,
+   "回链": "https://x.com/DeepBlueX0/status/2124148150525128836",
+   "对象": "@DeepBlueX0",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "角色图 + 深度图 + 背景 + 装饰框做全息视差动画，四模型同题",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-203-1-a11f9dd1c373.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-203-1-81f1ab3f9fc3.mp4",
+   "media_count": 5,
+   "thumb": true,
+   "supporting_urls": [
+    "https://x.com/DeepBlueX0/status/2124148165456896504"
+   ],
+   "upstream": {
+    "title": "Compare four holographic parallax animations",
+    "observation": "The creator describes using four image inputs to generate holographic parallax animation and compares four named outputs.",
+    "notes": "The creator lists the outputs from left to right and supplies the original task in a reply. The input uses a character image, depth map, background and decorative frame."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124157978425294867",
+   "no": 204,
+   "回链": "https://x.com/chetaslua/status/2124157978425294867",
+   "对象": "@chetaslua",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "纯代码 ASCII 角色动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-204-1-ac09984e8d2e.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-204-1-58ddb14c108f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate figures in ASCII with code",
+    "observation": "The creator identifies a pure-code ASCII experiment. The original clip shows animated figures drawn in text.",
+    "notes": "The original clip presents the figures as animated text. The source attributes both the visual and its code to the experiment."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124246473667961005",
+   "no": 217,
+   "回链": "https://x.com/jony_palino/status/2124246473667961005",
+   "对象": "@jony_palino",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "斑马动画四模型（Neon / Carbon / Fable 5.2 / DeepSeek V4.1 Flash），提示和配置是否一致没说",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-217-1-50fbb1ab984d.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-217-1-b408ad8ddc0a.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four animated zebra scenes",
+    "observation": "The creator presents four labeled animated zebra scenes from Neon, Carbon, Fable 5.2, and DeepSeek V4.1 Flash.",
+    "notes": "The clip supports a visual comparison of the submitted outputs. The author does not specify an identical prompt or generation configuration."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124322570652528876",
+   "no": 225,
+   "回链": "https://x.com/anabology/status/2124322570652528876",
+   "对象": "@anabology",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "Neon 主导的音乐视频，作者花几天来回改",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-225-1-7b92100ced8e.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-225-1-128f7f022ace.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Iterate on a Neon-directed music video",
+    "observation": "The creator gave Neon room to direct a music video and reports revisiting it over multiple days.",
+    "notes": "The original post presents the later edit as an iteration result. It does not identify every separate visual or audio tool."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124365617243595014",
+   "no": 232,
+   "回链": "https://x.com/GeekCatX/status/2124365617243595014",
+   "对象": "@GeekCatX",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "照参考片段剪出奇幻转场，旁白用 Doubao TTS2 克隆",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "教程",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-232-1-6fcad8e8f8d9.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-232-1-36b1032c3599.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Edit a fantasy transition from a reference clip",
+    "observation": "The creator supplied a reference clip and credits Neon for the edit, while Doubao TTS2 supplied the cloned narration.",
+    "notes": "The source video is the edited result. The creator identifies the reference clip as a separate input, and credits Doubao TTS2 for narration."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124460788501106722",
+   "no": 238,
+   "回链": "https://x.com/chetaslua/status/2124460788501106722",
+   "对象": "@chetaslua",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "Neon 自选歌词、纯代码写歌，配 ASCII 动画和字幕",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-238-1-2ca901896111.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-238-1-ae91d567a285.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Write a song and ASCII visualizer in code",
+    "observation": "The creator asked Neon to pick its own lyrics and animate an ASCII depiction of its thought process.",
+    "notes": "The author specifies a code-only setup with no external assets, TTS, or plugins. The clip includes the animated character display and captions."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124474268079567329",
+   "no": 242,
+   "回链": "https://x.com/AIMind_Ai/status/2124474268079567329",
+   "对象": "@AIMind_Ai",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "冰冻西瓜「冻住—融化—爆开」四模型同题，作者附了耗时和成本估算",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-242-1-8782fd0ff6d5.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-242-1-51a984366ca1.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare four frozen-watermelon animations",
+    "observation": "The creator reports using the same freeze, melt, and burst brief for four models. The four labeled panels show the individual outputs in a single comparison clip.",
+    "notes": "The comparison records one test by the creator. The displayed runtime and cost estimates depend on the reported setup."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124897056280219998",
+   "no": 255,
+   "回链": "https://x.com/ZryMiller/status/2124897056280219998",
+   "对象": "@ZryMiller",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "落叶四季动画对 Astra 6.2 Max：Neon 用时约两倍、贵一半",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-23",
+   "成本": "Neon xhigh 1 小时 31 分 · 15.36 美元；Astra 46 分 32 秒 · 10.15 美元",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-255-1-2311b13e9b83.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-255-1-b9581458709c.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two models animating a leaf through seasons",
+    "observation": "The video pairs Gemini 4 Neon xhigh with Astra 6.2 Max on the seasonal scene.",
+    "notes": "The author reports 1 h 31 min and $15.36 for Neon, and 46 min 32 s and $10.15 for Astra in this comparison."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124998786863055080",
+   "no": 260,
+   "回链": "https://x.com/OdinLovis/status/2124998786863055080",
+   "对象": "@OdinLovis",
+   "类型": "动效",
+   "子类": "动态图形",
+   "摘要": "Neon 用代码画五张关键帧，H3 Max 据此生成最终角色动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-260-1-b73020bdc4b1.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-260-1-8a7df02af305.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Use code-drawn keyframes to guide character animation",
+    "observation": "The video shows several character examples and their keyframe timelines.",
+    "notes": "The author credits Neon with drawing five keyframes in code and H3 Max with turning those drawings into the final animation."
+   },
+   "需要拍板": "成片由视频模型 H3 Max 生成，Neon 只画关键帧，算不算 Neon 的用例",
+   "票拟": "同 #5：收录，归动态图形"
+  },
+  {
    "id": "x-2123158145380085991",
    "no": 7,
    "回链": "https://x.com/HarshithLucky3/status/2123158145380085991",
@@ -1876,6 +4316,158 @@
     "title": "Compare architectural illustrations with Opus 5.5",
     "observation": "The tester compared the models using the same prompt at their highest available reasoning.",
     "notes": "The author reported about 20 minutes and USD 3.50 for Neon and 18 minutes and USD 7.20 for Opus, preferring the Opus output."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123658087722856773",
+   "no": 110,
+   "回链": "https://x.com/robinebers/status/2123658087722856773",
+   "对象": "@robinebers",
+   "类型": "动效",
+   "子类": "绘图与插画",
+   "摘要": "Neon 配合 Paper 设计的落地页",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-110-1-680ee1274833.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Design a landing page with Paper",
+    "observation": "The creator attributes a landing-page design to a Neon and Paper workflow and includes a screenshot of the layout.",
+    "notes": "The screenshot shows the page composition in the presented workflow. The creator attributes the design to Neon with Paper."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123722575884763480",
+   "no": 115,
+   "回链": "https://x.com/Haleeeemahh/status/2123722575884763480",
+   "对象": "@Haleeeemahh",
+   "类型": "动效",
+   "子类": "绘图与插画",
+   "摘要": "Sundar Pichai 的 SVG 肖像",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-115-1-6b9d34896640.png",
+   "video": null,
+   "media_count": 1,
+   "thumb": false,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Draw an SVG portrait of Sundar Pichai",
+    "observation": "The creator identifies the posted portrait as an SVG generated with Neon. The original image provides the visual outcome.",
+    "notes": "The original image presents the SVG portrait as the result of one model task. The author names the subject and the model."
+   },
+   "需要拍板": "真人肖像（Google CEO Sundar Pichai），非本人授权",
+   "票拟": "同 #10：收录、回链保留，不放缩略图"
+  },
+  {
+   "id": "x-2123733388461006999",
+   "no": 119,
+   "回链": "https://x.com/thegenioo/status/2123733388461006999",
+   "对象": "@thegenioo",
+   "类型": "动效",
+   "子类": "绘图与插画",
+   "摘要": "富士山风景画，同题串里的 Neon 版",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-119-1-3f6cf888062a.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://x.com/thegenioo/status/2123733377626829049"
+   ],
+   "upstream": {
+    "title": "Draw a Mount Fuji landscape",
+    "observation": "The creator identifies this as the Neon version in a Mount Fuji drawing thread.",
+    "notes": "The original demonstrates a scene with mountains, foliage and a lake reflection. This case records the Neon output."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123740760306827297",
+   "no": 120,
+   "回链": "https://x.com/BubbleBrain/status/2123740760306827297",
+   "对象": "@BubbleBrain",
+   "类型": "动效",
+   "子类": "绘图与插画",
+   "摘要": "纯代码画的三张图",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-120-1-0af17d5fdeb2.jpg",
+   "video": null,
+   "media_count": 3,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Generate three distinct graphics entirely in code",
+    "observation": "The creator attributes the three outputs to Neon and describes them as code-generated. The source attachments show the resulting images.",
+    "notes": "The three original images are visual results of the creator's code-only drawing experiment. The source attributes the renderings to Neon."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123895603973537832",
+   "no": 158,
+   "回链": "https://x.com/chetaslua/status/2123895603973537832",
+   "对象": "@chetaslua",
+   "类型": "动效",
+   "子类": "绘图与插画",
+   "摘要": "代码一笔笔画出一幅画的延时动画",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-158-1-3d83cb3153ed.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-158-1-32e734b1fd02.mp4",
+   "media_count": 2,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Draw a picture through a code timelapse",
+    "observation": "The creator attributes a code-generated drawing timelapse to Neon. The original media shows the progression of the drawing.",
+    "notes": "The original clip shows the drawing progressing in time. The author attributes the generated visual program to Neon."
    },
    "需要拍板": null,
    "票拟": null
@@ -2128,6 +4720,156 @@
     "title": "Explain model training with a music video",
     "observation": "The creator asked Gemini 4 Neon for a music video about how frontier models are trained.",
     "notes": "The published video uses lyrics and animated diagrams to depict training and post-training. The source is evidence of the presentation workflow."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124028084022353961",
+   "no": 178,
+   "回链": "https://x.com/antiAIvo/status/2124028084022353961",
+   "对象": "@antiAIvo",
+   "类型": "动效",
+   "子类": "科普可视化",
+   "摘要": "把代理循环的回合状态做成交互图，代码和状态图联动高亮",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "教程",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-178-1-7c5ece5f7cef.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-178-1-4f6d09202c74.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Visualize the turn state of an agent loop",
+    "observation": "The creator used Neon to present an agent loop as an interactive HTML explanation.",
+    "notes": "The video shows linked highlights between the code and diagram, plus branch filters for different exit paths."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124318343780090323",
+   "no": 224,
+   "回链": "https://x.com/doboku_works/status/2124318343780090323",
+   "对象": "@doboku_works",
+   "类型": "动效",
+   "子类": "科普可视化",
+   "摘要": "简化二维渗流计算加三维剖面，演示堤防漫顶、渗流、管涌和冲刷",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-224-1-660c143ab28d.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-224-1-90625643834c.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Visualize levee failure modes with a 3D cross-section",
+    "observation": "The creator used Neon for a study visualization pairing a simplified two-dimensional seepage calculation with a three-dimensional section.",
+    "notes": "The views cover overtopping, seepage, piping and scour. The author presents them as personal study material."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124352577852821919",
+   "no": 227,
+   "回链": "https://x.com/chasen_liao/status/2124352577852821919",
+   "对象": "@chasen_liao",
+   "类型": "动效",
+   "子类": "科普可视化",
+   "摘要": "用交互图讲 Pi 代理框架的四个内置工具、MCP 上下文和扩展边界",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "教程",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-227-1-15fc189a1e88.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-227-1-0d9f175cbc3f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Explain Pi's agent harness with an interactive diagram",
+    "observation": "The creator used Neon to illustrate the Pi harness and its four built-in tools.",
+    "notes": "The walkthrough covers tool calls, MCP context and the boundary between the core and extensions. The video shows readers stepping through states."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124508873897726028",
+   "no": 243,
+   "回链": "https://x.com/thebuggeddev/status/2124508873897726028",
+   "对象": "@thebuggeddev",
+   "类型": "动效",
+   "子类": "科普可视化",
+   "摘要": "按 Navarro / Gullstrand 人眼模型做的交互式眼球光学，可调焦，能看散光和矫正镜片",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-243-1-d0dca018e12c.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-243-1-a6e63a9e64b8.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Teach human-eye optics with an interactive model",
+    "observation": "The video demonstrates a 3D eye, focus controls, lens adjustments, and color vision views.",
+    "notes": "The author used Neon to build the educational visualization based on Navarro and Gullstrand eye models. The displayed demos include astigmatism and corrective lenses."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124698835801031129",
+   "no": 249,
+   "回链": "https://x.com/DynamicWebPaige/status/2124698835801031129",
+   "对象": "@DynamicWebPaige",
+   "类型": "动效",
+   "子类": "科普可视化",
+   "摘要": "浏览器里实时算卫星轨道：缓存 CelesTrak 公开数据，星链、国际空间站、GPS 都能看",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-249-1-8e3a28ab80f1.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-249-1-53d247877385.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a browser tracker for live satellite orbits",
+    "observation": "The video shows satellites and orbital tracks changing as the author moves around the globe.",
+    "notes": "The author used Neon to build the tracker and describes how it uses public orbital data to predict positions for objects including Starlink satellites, the ISS, and GPS satellites."
    },
    "需要拍板": null,
    "票拟": null
@@ -2403,6 +5145,276 @@
    "票拟": null
   },
   {
+   "id": "x-2123760487183872482",
+   "no": 130,
+   "回链": "https://x.com/thebuggeddev/status/2123760487183872482",
+   "对象": "@thebuggeddev",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "照参考图做的浏览器四足机器人仿真：程序化着色、物理和线缆模拟",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-130-1-57d1a7297441.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-130-1-0bf50c697b90.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a procedural quadruped robot simulation",
+    "observation": "The creator gives Neon credit for a simulated quadruped derived from a reference image and reports procedural shaders, physics and cable simulation.",
+    "notes": "The demonstration shows the simulated model and materials. The post describes an in-browser prototype with procedural shaders and simulated motion."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123947041147740484",
+   "no": 168,
+   "回链": "https://x.com/atakoylanai/status/2123947041147740484",
+   "对象": "@atakoylanai",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "游戏《The Last Take》两版场景同题对 Fable 5.2，只比画面、没有试玩",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-168-1-d3791fbcdfd2.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-168-1-33c5197747b2.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two Last Take game scenes",
+    "observation": "The creator compares versions of The Last Take attributed to Neon and Fable 5.2.",
+    "notes": "The original side-by-side clip shows the game views and interface treatments. The post provides no independent playability test."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124174497914003925",
+   "no": 209,
+   "回链": "https://x.com/jan_volad/status/2124174497914003925",
+   "对象": "@jan_volad",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "Minecraft 里按雪莱《奥西曼狄斯》建造，同题对 Sol：Neon 更慢，花费约 2.7 倍",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": "Neon 19 分钟 · 2.88 美元；Sol 12 分钟 · 1.06 美元",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-209-1-3bad09e19ba2.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-209-1-2c405e9f4e01.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Minecraft interpretations of Ozymandias",
+    "observation": "The creator used the same prompt based on Shelley's poem. Their post reports 19 minutes and $2.88 for Neon, and 12 minutes and $1.06 for Sol.",
+    "notes": "The side-by-side outputs reflect one interpretation of the same poem from each model. Both timing and cost figures come from the creator's runs."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124308264456233400",
+   "no": 221,
+   "回链": "https://x.com/jan_volad/status/2124308264456233400",
+   "对象": "@jan_volad",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "Minecraft 搭八个影视场景同题对 Sol：Neon 22 分钟、Sol 24 分钟",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": "Neon 22 分钟 · Sol 24 分钟",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-221-1-5f26eb812b14.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-221-1-538854ff5d01.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Minecraft builds of eight television locations",
+    "observation": "The creator assigned the same eight-location Minecraft brief to Neon and Sol.",
+    "notes": "The labeled comparison accompanies author-reported totals of 22 minutes for Neon and 24 for Sol. The creator separately reports the costs and their visual preference."
+   },
+   "需要拍板": "复刻八部影视作品的场景，涉及他人 IP",
+   "票拟": "照收、标 ⚠️（同 #42）"
+  },
+  {
+   "id": "x-2124309371932832221",
+   "no": 222,
+   "回链": "https://x.com/LyalinDotCom/status/2124309371932832221",
+   "对象": "@LyalinDotCom",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "在 AI Studio 做的骰子小工具，给自制桌游用",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-222-1-56174d1476fd.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a dice roller in AI Studio",
+    "observation": "The creator describes using Neon in Google AI Studio for a dice roller used in homemade board games.",
+    "notes": "The attached image shows the die and its interface. The application has a single, clearly described task."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124325874212446345",
+   "no": 226,
+   "回链": "https://x.com/jacalulu/status/2124325874212446345",
+   "对象": "@jacalulu",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "Astrolab 密室逃脱原型：一次请求做出首个可玩版本，朋友试玩后小改",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-226-1-949fefc74792.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-226-1-9c47f9e589ce.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype an escape room with playable clues",
+    "observation": "The author credits Neon for creating the first playable Astrolab escape room from one request.",
+    "notes": "The creator reports making small changes after a friend played it. The video shows the puzzle environment and workbench."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124439072235991520",
+   "no": 236,
+   "回链": "https://x.com/thorstenball/status/2124439072235991520",
+   "对象": "@thorstenball",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "Neon + Amp 做的 tvOS 回合制炮战游戏原型（开发中）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-236-1-383dae26ca13.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a turn-based artillery game for tvOS",
+    "observation": "The developer credits Neon and Amp's Mac sidecars in a tvOS artillery-game prototype.",
+    "notes": "The original clip shows the match playfield and development setup. The post documents work in progress."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124568183902449764",
+   "no": 245,
+   "回链": "https://x.com/venturetwins/status/2124568183902449764",
+   "对象": "@venturetwins",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "3D 黄金街里的第一人称推理游戏：16 家酒吧可进、能问话查线索，故事和预告片都出自 Neon",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-245-1-c8850b38c8df.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-245-1-2389fb584242.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a first-person mystery in a 3D neighborhood",
+    "observation": "The walkthrough shows the player entering venues, interviewing characters, and examining clues.",
+    "notes": "The author credits Neon with the storyline, the 3D recreation of Golden Gai, characters and clues in 16 accessible bars, and a trailer."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2125016726224212386",
+   "no": 261,
+   "回链": "https://x.com/MathiBarea/status/2125016726224212386",
+   "对象": "@MathiBarea",
+   "类型": "小游戏",
+   "子类": "游戏互动",
+   "摘要": "等距视角 Three.js 地牢探索：自动探索，玩家随时可接管",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-24",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-261-1-62412c1ed0e3.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-261-1-8448d9e3caf4.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a dungeon explorer with manual takeover",
+    "observation": "The Three.js prototype shows a character exploring torchlit rooms and finding loot.",
+    "notes": "The author credits Neon with the game and says the player can take control at any point."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
    "id": "x-2123171058002088343",
    "no": 70,
    "回链": "https://x.com/Arcadia_Bao/status/2123171058002088343",
@@ -2488,6 +5500,276 @@
     "title": "Generate a fantasy novel opening",
     "observation": "The author used Neon for a writing test and published the opening of a Chinese fantasy story.",
     "notes": "The post shows a completed opening excerpt. Its length and quality do not establish the model's long-form performance."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123744162285785300",
+   "no": 121,
+   "回链": "https://x.com/poolmoon6/status/2123744162285785300",
+   "对象": "@poolmoon6",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "让 Neon High 分析作者三周的 X 数据，给出各指标的相关性排序",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-121-1-d3d49f1d7a7f.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Analyze three weeks of social analytics",
+    "observation": "The creator asked Neon High to review three weeks of their X metrics and reports receiving a ranked correlation analysis of the indicators. The attached output shows part of the analysis.",
+    "notes": "The attachment shows part of the correlation output for the author's three-week sample. Correlation findings are specific to the reported account data."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123751869319389642",
+   "no": 125,
+   "回链": "https://x.com/HiromitsuTakagi/status/2123751869319389642",
+   "对象": "@HiromitsuTakagi",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "日本政府工作组文件的音频摘要，配上 Neon 做的动态画面",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-125-1-6d61156c32ae.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-125-1-8144b9389ca3.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Animate a policy briefing from an audio summary",
+    "observation": "The creator uses a Japanese public working-group document as source material, a Gemini Notebook audio summary as input and Neon for the accompanying video.",
+    "notes": "The creator identifies the public meeting document and uses a separately generated audio summary. Neon is credited with making the accompanying video."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123824825198170569",
+   "no": 141,
+   "回链": "https://x.com/AndroidDev/status/2123824825198170569",
+   "对象": "@AndroidDev",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "Android Developers 演示：用 Neon 给约一千段素材建索引再剪片",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-141-1-2b58a5045533.png",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-141-1-a8c7174a1ef5.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Turn a large clip collection into a video",
+    "observation": "The Android Developers account presents a workflow that indexes roughly a thousand clips with Neon and shows the resulting video workflow.",
+    "notes": "The Android Developers source demonstrates searching a large clip set as part of the editing workflow. The approximate clip count is publisher-reported."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123880090203570480",
+   "no": 153,
+   "回链": "https://x.com/DynamicWebPaige/status/2123880090203570480",
+   "对象": "@DynamicWebPaige",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "用 Neon 代理群探索南极冰流速度和冰床地形（思韦茨、派恩岛冰川）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-153-1-3751af053ea4.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Explore Antarctic data through an agent workflow",
+    "observation": "The creator reports using a Neon agent swarm to explore public satellite velocities and Antarctic bed topography.",
+    "notes": "The posted plots accompany exploration of Thwaites and Pine Island glaciers. The source reports an experimental workflow."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124030792385052735",
+   "no": 179,
+   "回链": "https://x.com/DynamicWebPaige/status/2124030792385052735",
+   "对象": "@DynamicWebPaige",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "Antigravity 里用 Neon 多代理处理 NASA InSight 四年的火星地震波形",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-179-1-e8e966e654bb.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Explore Martian seismic waveforms with agents",
+    "observation": "The creator says Neon in Antigravity processed four years of public NASA InSight waveforms with an agent swarm. The charts are exploratory results shared by the author.",
+    "notes": "The attachment records an exploratory transformation of public NASA readings. Its interpretation remains an author-reported research aid."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124041518109614235",
+   "no": 185,
+   "回链": "https://x.com/risui1012/status/2124041518109614235",
+   "对象": "@risui1012",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "500 字日语短篇挑战：作者本人对 Sol / Neon / Opus 的初稿",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-185-1-49210b78c3ea.jpg",
+   "video": null,
+   "media_count": 8,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare three models and a human short story",
+    "observation": "The author supplies a shared 500-character challenge and compares an unassisted human version with initial drafts from Sol, Neon and Opus.",
+    "notes": "The author identifies the human-written answer and three model outputs. The sample records one Japanese writing challenge, with the author explaining their own comparison."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124132842179350814",
+   "no": 199,
+   "回链": "https://x.com/DynamicWebPaige/status/2124132842179350814",
+   "对象": "@DynamicWebPaige",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "Neon + Antigravity + Google 媒体工具 + TTS + HyperFrames 做的 90 秒讲解视频",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-199-1-fe669c11d8c2.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-199-1-96168cce27f0.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Produce a short explainer in Antigravity",
+    "observation": "The creator credits Neon and Antigravity for building a 90-second explainer and lists Google media and TTS tools plus HyperFrames as parts of the workflow.",
+    "notes": "The author describes a multi-tool production and identifies the Neon-assisted steps. The attachment is evidence for the produced explainer."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124143855474024663",
+   "no": 202,
+   "回链": "https://x.com/aug5thmusic/status/2124143855474024663",
+   "对象": "@aug5thmusic",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "用 LilyPond 写钢琴玛祖卡，同题对 Fable 5.2，附两份乐谱",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-202-1-e3bd42078e4b.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-202-1-72d2c08479e2.mp4",
+   "media_count": 2,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two generated LilyPond mazurkas",
+    "observation": "The creator asked Neon and Fable 5.2 for a piano mazurka in LilyPond using the same brief.",
+    "notes": "The two original attachments present the resulting scores. The exact request is printed in the source."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124175490516918376",
+   "no": 210,
+   "回链": "https://x.com/GeekCatX/status/2124175490516918376",
+   "对象": "@GeekCatX",
+   "类型": "资料",
+   "子类": "知识工作",
+   "摘要": "用现成的知识视频技能加渲染优化，做出两分多钟的知识短片",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-210-1-537494d8c9fe.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-210-1-41bd33ccd376.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Render a short knowledge video from a skill",
+    "observation": "The author used Neon with their existing knowledge-video skill and a separate rendering optimization to finish a video over two minutes long. Their timing and quota figures reflect this run.",
+    "notes": "The post separates the reusable video skill from the rendering optimization. The media is the result of that combined workflow."
    },
    "需要拍板": null,
    "票拟": null
@@ -2608,6 +5890,698 @@
     "title": "Rework a Spotify recommendation MCP",
     "observation": "The creator used Neon to revise a Spotify recommendation MCP originally built with Argon.",
     "notes": "The creator reported bug fixes and an unrequested taste-based recommendation model. The post does not provide recommendation accuracy."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123640619931484511",
+   "no": 106,
+   "回链": "https://x.com/openclaw/status/2123640619931484511",
+   "对象": "@openclaw",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "OpenClaw 在已提交的推荐模型配置里列入 gemini-4-neon",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-106-1-7d8612587051.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://github.com/openclaw/openclaw/blob/adb2f7c4d4bc3b7479b180c24db943b9cc64923c/scripts/lib/recommended-models.json"
+   ],
+   "upstream": {
+    "title": "Find the Neon model entry in OpenClaw",
+    "observation": "OpenClaw documents Gemini 4 Neon as a recommended model in its committed configuration.",
+    "notes": "The OpenClaw account announced the entry and lists gemini-4-neon in its published recommended-model configuration. The sources establish that the entry exists."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123659651703292096",
+   "no": 111,
+   "回链": "https://x.com/GOD2FREEX/status/2123659651703292096",
+   "对象": "@GOD2FREEX",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "经 Grok Bot 调 Neon 做的 GROUND 仪表盘，汇集公开地理数据和新闻",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-111-1-93e664897230.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-111-1-18a94faed52a.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a dashboard for public geospatial feeds",
+    "observation": "The creator credits a Grok Bot workflow using Neon for the GROUND interface, which they describe as combining public geospatial feeds and news. The source video shows the dashboard.",
+    "notes": "The original video shows the GROUND dashboard. The author describes routing the build through Grok Bot with Neon and combining public sources in one interface."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123753724367826978",
+   "no": 126,
+   "回链": "https://x.com/SimonT242613/status/2123753724367826978",
+   "对象": "@SimonT242613",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Antigravity 群代理看板：Neon 当总调度，其他代理分管前端",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-126-1-6c3fe29fa2c2.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Assign models to roles on a swarm board",
+    "observation": "The creator demonstrates an Antigravity swarm using Neon as Orchestrator along with agents assigned to frontend roles.",
+    "notes": "The screenshot shows the model assignments and task state in this particular project. The author describes separate setup observations from their own use."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123834081515635115",
+   "no": 146,
+   "回链": "https://x.com/superdoteng/status/2123834081515635115",
+   "对象": "@superdoteng",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "工程团队用 Neon 把 Gemini 接进自家聊天 / 终端界面，带后台代理、中途转向和用量显示",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-146-1-144e4deed3ec.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-146-1-486b313368a4.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Integrate Neon into a chat interface",
+    "observation": "The engineering team describes using an incoming model to help integrate its provider into its own chat UI and credits Neon for the shown result.",
+    "notes": "The original shows the interface connecting chat and terminal flow. The developer lists background agents, steering and usage display."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123843882937155607",
+   "no": 149,
+   "回链": "https://x.com/thtbee_/status/2123843882937155607",
+   "对象": "@thtbee_",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Neon 当调度、Hydrogen 代理分轮搭 Three.js V12 发动机可视化",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-149-1-6d1c71ce1847.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-149-1-5487f081868e.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Coordinate a Hydrogen swarm for engine visualization",
+    "observation": "The author assigned Neon the coordinator role and reports using Hydrogen agents to build a Three.js V12 visualization over several iterations.",
+    "notes": "The creator describes Neon as coordinator and Hydrogen agents as builders. The original shows the V12 visualization that came out of the iterations."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123906899074822159",
+   "no": 160,
+   "回链": "https://x.com/davis7/status/2123906899074822159",
+   "对象": "@davis7",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "可 3D 打印的机械玩具同题对 Fable：打印出来，作者说 Neon 版齿轮更稳",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-160-1-2ac12dc80c68.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two printed mechanical toy designs",
+    "observation": "The author invited Neon and Fable to propose a 3D-printable object without further direction. Their photo shows both prints, and the author reports that the Neon print's gears were more stable.",
+    "notes": "The photo shows both printed objects. Gear stability is a qualitative observation made by the person who printed the devices."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123934402510287059",
+   "no": 165,
+   "回链": "https://x.com/davis7/status/2123934402510287059",
+   "对象": "@davis7",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "一句话描述充电器，让 Neon 设计外壳并实际打印出来",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-165-1-5ca9c7b79790.jpg",
+   "video": null,
+   "media_count": 2,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Design a printable charger enclosure",
+    "observation": "The author gave Neon a brief description of a charger and asked it to design and print an enclosure. Their original photo shows the printed part.",
+    "notes": "The original photo shows the printed enclosure for the charging device. The initial task was a short description rather than a detailed design specification."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123934736049488318",
+   "no": 166,
+   "回链": "https://x.com/PawelHuryn/status/2123934736049488318",
+   "对象": "@PawelHuryn",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "AFK Pilot 扩展 4.16 / 4.17 版经 Antigravity CLI 接入 Neon",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-166-1-719205d06961.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Add Neon to the AFK Pilot extension",
+    "observation": "The extension maintainer reports adding access to Neon through the Antigravity CLI in AFK Pilot versions 4.16.0 and 4.17.0 and shows the extension interface.",
+    "notes": "The extension maintainer lists the two releases and the Antigravity CLI integration. The original image accompanies the versioned change."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124036617937760579",
+   "no": 182,
+   "回链": "https://x.com/GoGoFly23/status/2124036617937760579",
+   "对象": "@GoGoFly23",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Neon 通过 EasyEDA MCP 设计桌面宠物控制板和充电底座的 PCB，未做硬件验证",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-182-1-ea3cf789e3e3.jpg",
+   "video": null,
+   "media_count": 7,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Design a desktop pet PCB in Antigravity",
+    "observation": "The creator describes Neon operating an EasyEDA MCP workflow for a desktop pet controller and its charging dock.",
+    "notes": "The original attachments document component selection, schematics and routing. The post presents design evidence and does not report hardware validation."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124037902594387991",
+   "no": 183,
+   "回链": "https://x.com/WrongNebula/status/2124037902594387991",
+   "对象": "@WrongNebula",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "借 Apple Depth Pro 2 的深度估计做法线贴图和其他 PBR 贴图工具",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-183-1-3cb208dca4ab.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-183-1-bc725e19fcf1.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Generate normal maps from depth estimates",
+    "observation": "The creator reports modifying Apple Depth Pro 2 weights with Neon's help and producing a procedural tool for normal maps and other PBR maps.",
+    "notes": "The workflow uses an estimated depth map as an intermediate. The author shows an example of the material maps and attributes the work on the tool to Neon."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124083607635718386",
+   "no": 189,
+   "回链": "https://x.com/WrongNebula/status/2124083607635718386",
+   "对象": "@WrongNebula",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "基于物理的胶片渲染与扫描模拟原型，附开发连帖",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-189-1-1c30899f38b7.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a film rendering and scanning emulator",
+    "observation": "The creator credits Neon with a physically based film-rendering and scanning project and shares a development thread alongside the preview. No independent cost measurement was provided.",
+    "notes": "The original preview shows the film-rendering treatment. The creator links ongoing development and the example reflects that stage."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124105099522068925",
+   "no": 191,
+   "回链": "https://x.com/TheDoraaaaaaaa/status/2124105099522068925",
+   "对象": "@TheDoraaaaaaaa",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "用 Neon 做的代码托管网站原型",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-191-1-e229f7eea576.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-191-1-5ced1b8bdd0c.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a code-hosting interface",
+    "observation": "The creator credits Neon with building a code-hosting prototype and posts a video showing the application.",
+    "notes": "The original video shows the prototype interface. The developer credits Neon for the build."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124158885749485816",
+   "no": 205,
+   "回链": "https://x.com/PokeBenchTV/status/2124158885749485816",
+   "对象": "@PokeBenchTV",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "让 Neon 再查一遍 CI，作者说类型检查从 6.5 分钟降到 1.5 分钟",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-205-1-7b61661c2400.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Reduce CI type-check time in an existing codebase",
+    "observation": "The developer reports using Neon to revisit CI after a prior optimization. Their post reports type checking dropping from 6.5 minutes to 1.5 minutes on their codebase.",
+    "notes": "The screenshot accompanies the developer's before-and-after timing. The stated improvement applies to the codebase and CI setup in the post."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124160567417897088",
+   "no": 207,
+   "回链": "https://x.com/rafaelcaricio/status/2124160567417897088",
+   "对象": "@rafaelcaricio",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "和 Carbon 一起为 Microduck 开发本体感知 JEPA 辅助模块，只在仿真里验证",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-207-1-53c032afc54f.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-207-1-ea19fe8ae519.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a JEPA sidecar in Microduck simulation",
+    "observation": "The creator reports using Gemini 4 Neon and Carbon while developing a proprioceptive JEPA sidecar for Microduck.",
+    "notes": "The source describes the prototype as simulation-only. It credits both models without assigning individual parts of the implementation."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124192968345338206",
+   "no": 212,
+   "回链": "https://x.com/ai_for_success/status/2124192968345338206",
+   "对象": "@ai_for_success",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Neon 读 MotionBricks 仓库，用里面的 ONNX 模型在没有 NVIDIA 显卡的本机跑出角色动作演示",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-212-1-90af2b83d938.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-212-1-5908a6b66d3f.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Run a MotionBricks character demo locally",
+    "observation": "The creator credits Neon with inspecting the MotionBricks repo and setting up an interactive demo using its ONNX models. The creator reports running it locally without an NVIDIA GPU.",
+    "notes": "The original demo displays the built character and motion controls. The local run is reported for the creator's setup."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124293069797495257",
+   "no": 220,
+   "回链": "https://x.com/jake_j_jung/status/2124293069797495257",
+   "对象": "@jake_j_jung",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "离线日英词典 JPEN Dict 1.8.0 的 macOS 界面改用 Antigravity 里的 Neon 来做",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-220-1-b51af065b24f.jpg",
+   "video": null,
+   "media_count": 7,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Develop the JPEN Dict macOS interface",
+    "observation": "The developer reports switching to Neon in Antigravity while developing JPEN Dict 1.8.0.",
+    "notes": "The seven original attachments document parts of the offline Japanese–English dictionary interface. The developer attributes interface cleanup to their Neon-assisted workflow."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124355729507365148",
+   "no": 229,
+   "回链": "https://x.com/G33K13765260/status/2124355729507365148",
+   "对象": "@G33K13765260",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "用 Neon 做并上线的资金流动性看板 SI Liquidity Radar",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-229-1-7e81a5c9049e.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-229-1-006c1092d04c.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build an interactive liquidity radar",
+    "observation": "The creator credits Neon with building a published SI Liquidity Radar.",
+    "notes": "The source video shows the visualization and interaction. The build time is reported for this deployment."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124421508563149279",
+   "no": 235,
+   "回链": "https://x.com/Leviwoyun/status/2124421508563149279",
+   "对象": "@Leviwoyun",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Neon 调度五个 Hydrogen 代理用 Three.js 搭兰博基尼 Veneno（含内饰），迭代三轮",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-235-1-043c69234b09.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-235-1-de84a06d03f1.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Coordinate a Three.js car build with Hydrogen agents",
+    "observation": "The creator assigned Neon as coordinator for five Hydrogen agents building a Lamborghini Veneno in Three.js.",
+    "notes": "The author reports three iterations. The original clip shows the rendered car and interior from multiple angles."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124570040318005314",
+   "no": 246,
+   "回链": "https://x.com/WichtelArt/status/2124570040318005314",
+   "对象": "@WichtelArt",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "通过 MCP 把自建 DAW 接给 Neon，直接往钢琴卷帘里写音符",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-246-1-d3f6fe0d1fab.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-246-1-8f9dda0956e4.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compose a piano piece through a custom DAW",
+    "observation": "The recording shows the completed arrangement scrolling with playback.",
+    "notes": "The author used Neon in Antigravity with a custom DAW. The public post gives the descriptor “nice” and shows the resulting music."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124733026282406216",
+   "no": 250,
+   "回链": "https://x.com/ivanleomk/status/2124733026282406216",
+   "对象": "@ivanleomk",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Antigravity 里训练自定义唤醒词「hey vanya」，再接意图分类器和 Home Assistant",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/posters/case-250-1-0974fdf48dde.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/videos/case-250-1-0b48e53c99c7.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Train a custom wake word for home automation",
+    "observation": "The demonstration shows the wake-word model running alongside voice-triggered home automation.",
+    "notes": "The author shows the trained hey_vanya.onnx model. A separate Gemini Decisions classifier chooses actions, and the author shows Home Assistant deployed by Neon."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124760076825301195",
+   "no": 251,
+   "回链": "https://x.com/ai_for_success/status/2124760076825301195",
+   "对象": "@ai_for_success",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Neon 串起 SAM 3 和 MatAnyone 2 的视频抠像原型",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "演示",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/images/case-251-1-86fdd55e6559.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a video matting workflow in Antigravity",
+    "observation": "The screenshot shows the author's frame previews from a work in progress.",
+    "notes": "The author used Gemini 4 Neon in Antigravity alongside Meta SAM 3 and MatAnyone 2. The source shows a prototype and provides no quantitative evaluation."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124975715141689818",
+   "no": 259,
+   "回链": "https://x.com/tensorfish/status/2124975715141689818",
+   "对象": "@tensorfish",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "Neon 写的 Zig + CUDA 本地推理引擎：RTX 5090 上跑 Inkling 2 Mini，100 万 token 上下文、显存 22.7/32 GiB",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-259-1-942e7735d7e9.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-259-1-2d6d085658aa.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Prototype a local inference engine for RTX 5090",
+    "observation": "The dashboard shows Inkling 2 Mini running with 22.7 of 32 GiB of GPU memory in use and zero spill.",
+    "notes": "The author credits Neon with writing the Zig and CUDA engine. The demonstration shows the resulting engine configured for a context of 1,048,576 tokens."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2125051736406770029",
+   "no": 262,
+   "回链": "https://x.com/DanielleFong/status/2125051736406770029",
+   "对象": "@DanielleFong",
+   "类型": "资料",
+   "子类": "工程集成",
+   "摘要": "把 SmallSF 仓库、公开天气潮汐和旧金山 311 排水口堵塞报告放进同一张地图",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "集成",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-24",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-262-1-b47e0ff38107.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-262-1-8e104b959b8b.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Build a map for tides and drain reports",
+    "observation": "The demonstration shows San Francisco map layers and individual drain report panels.",
+    "notes": "The author used Neon to build the hydrological prototype from the SmallSF repository, public weather data, and San Francisco 311 reports."
    },
    "需要拍板": null,
    "票拟": null
@@ -3274,6 +7248,770 @@
     "title": "Compare coding models with a composite index",
     "observation": "In the author's Models Engineering Index snapshot, Gemini 4 Neon leads the 20 ranked entries with a score of 68.1.",
     "notes": "The index aggregates public benchmark results with uneven coverage across models. The five author charts show the index, cost, or token use. The score reflects this dated snapshot."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123650600453693460",
+   "no": 107,
+   "回链": "https://x.com/PawelHuryn/status/2123650600453693460",
+   "对象": "@PawelHuryn",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "作者自建的修 bug 评测：Neon xhigh 63/105、high 57/105，附订阅成本估算",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-107-1-6d411a52a86a.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare benchmark scores at two reasoning levels",
+    "observation": "The benchmark maintainer presents results for both Neon xhigh and high on its bug-fixing evaluation.",
+    "notes": "The original chart provides the effort-level comparison. The author reports 63 scores out of 105 for xhigh and 57 for high, using their own cost estimate."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123757501531476294",
+   "no": 129,
+   "回链": "https://x.com/Leapofcode/status/2123757501531476294",
+   "对象": "@Leapofcode",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Astra 执白对 Neon 执黑的一盘棋：Astra 赢，作者附了双方 token 数",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-129-1-230174feb89a.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-129-1-a9b885b8c116.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Analyze a reported chess match against Astra",
+    "observation": "The author documents one game between Astra as White and Neon as Black.",
+    "notes": "The video shows the board. The creator reports an Astra win and provides per-model token counts for the match."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123782382876602540",
+   "no": 134,
+   "回链": "https://x.com/prz_chojecki/status/2123782382876602540",
+   "对象": "@prz_chojecki",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "ErdosBench 226 道研究级数学题：Neon 得 3.234 分，附 A/B/C 档分布（榜单方发布）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-134-1-551f173bb536.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare research-level math results on ErdosBench",
+    "observation": "The maintainer reports evaluating Neon on ErdosBench's 226 research-level math problems.",
+    "notes": "The attached results accompany a reported score of 3.234 and the distribution of A, B and C grades. The results reflect this benchmark and grading procedure."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123804028312203664",
+   "no": 136,
+   "回链": "https://x.com/nikhilchandak29/status/2123804028312203664",
+   "对象": "@nikhilchandak29",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "FutureSim 预测榜：榜单方说 Neon 第一",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-136-1-52f1bff62ba9.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://openforecaster.github.io/futuresim/"
+   ],
+   "upstream": {
+    "title": "Compare forecasting results on FutureSim",
+    "observation": "The publisher reports a top FutureSim score for Neon and presents the benchmark chart. The post describes tool calls and simulated questions across multiple domains.",
+    "notes": "The benchmark co-lead shares the ranking and the task breadth. The author's result is scoped to the documented FutureSim snapshot."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123826506287939624",
+   "no": 142,
+   "回链": "https://x.com/kickingkeys/status/2123826506287939624",
+   "对象": "@kickingkeys",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "BrushArena 访客投票榜：作者说 Neon 首次上榜即第一",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-142-1-a134e1ddeeac.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare visual outputs by BrushArena votes",
+    "observation": "The author reports Neon debuting at number one on BrushArena and presents a snapshot based on visitor votes.",
+    "notes": "The source reports a dated ranking from visitor votes. Interpret it alongside the models and submissions shown in the BrushArena snapshot."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123843589063008291",
+   "no": 148,
+   "回链": "https://x.com/boringmarketer/status/2123843589063008291",
+   "对象": "@boringmarketer",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "营销任务评测：Neon、Opus、Sol 两两盲投，评委来自五家实验室",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-148-1-9c51ceb178cc.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Evaluate models on marketing tasks",
+    "observation": "The evaluation author compares Neon, Opus and Sol on marketing tasks and shares a plotted result. Preserve the evaluator's own test conditions when describing the comparison.",
+    "notes": "The author describes the head-to-head voting procedure, including judges from five labs. The plot reports the comparison for the evaluated marketing tasks."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123877109907288098",
+   "no": 151,
+   "回链": "https://x.com/hyperstition_cc/status/2123877109907288098",
+   "对象": "@hyperstition_cc",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Hyper-Intervention：Neon 和另外六个模型当训练数据编辑器，看留出测试准确率随时间的变化",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-151-1-1842a7df516d.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Evaluate models as training-data editors",
+    "observation": "The benchmark authors test Neon and six other models as editors of training rollouts on Hyper-Intervention.",
+    "notes": "The published chart plots test-accuracy changes over session time for its math setting. The authors separately describe this benchmark's configuration and observed limitations."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123894236789739768",
+   "no": 157,
+   "回链": "https://x.com/leo_linsky/status/2123894236789739768",
+   "对象": "@leo_linsky",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "100 个多代理编程环境上的评测汇总（榜单方发布）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-157-1-9f4d245131ab.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Evaluate multi-agent coding environments",
+    "observation": "The evaluator reports running Neon and several competing models against 100 multi-agent coding environments.",
+    "notes": "The source provides an aggregate results table for the models evaluated. The comparison is bounded to those environments."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123910446021530047",
+   "no": 161,
+   "回链": "https://x.com/Letta_AI/status/2123910446021530047",
+   "对象": "@Letta_AI",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "FrontierMemory 记忆榜上的 Neon 成绩（Letta 发布）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-20",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-161-1-0b52f1bd3f05.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare performance on FrontierMemory",
+    "observation": "The benchmark maintainer posts a FrontierMemory result for Gemini 4 Neon.",
+    "notes": "The original image documents the ranked result for the evaluated model. The ranking reflects the maintained benchmark snapshot."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123945742872293505",
+   "no": 167,
+   "回链": "https://x.com/jerryjliu0/status/2123945742872293505",
+   "对象": "@jerryjliu0",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "ParseBench-2 文档解析（低推理档）：表格、版式分项成绩对比近期模型",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-167-1-2fc287ffe70d.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Evaluate page parsing and tabular layout",
+    "observation": "The ParseBench-2 publisher reports benchmarking Neon in low thinking mode against other model releases.",
+    "notes": "The original table reports separate measures for document parsing, tables and layout. Compare the named benchmark configuration and split."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123959051126177841",
+   "no": 171,
+   "回链": "https://x.com/op7418/status/2123959051126177841",
+   "对象": "@op7418",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "CodePilot 八个问题的修复对 Opus，由 Fable 打分：Neon 8.5，Opus 9",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-171-1-371bdf9cfbd4.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare fixes on eight issues in CodePilot",
+    "observation": "The developer used two models to fix eight issues identified in CodePilot and used a third model to grade their work. The source reports scores of 8.5 for Neon and 9 for Opus.",
+    "notes": "The author used Fable to identify issues and grade both changes. The resulting scores describe that evaluation setup and the chosen eight issues."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2123995317410349467",
+   "no": 175,
+   "回链": "https://x.com/vipinxtwt/status/2123995317410349467",
+   "对象": "@vipinxtwt",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Antigravity 里无人值守跑两小时以上，会话报身份验证过期",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "局限",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-175-1-6108a9aa4efc.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Observe session expiry during unattended work",
+    "observation": "The author says an Antigravity session with Neon ran for over two hours before returning an authentication-expired error. The screenshot documents the message for that session.",
+    "notes": "The screenshot shows the authentication-expired state in the reported session. The observation describes one unattended run in Antigravity."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124100080152035403",
+   "no": 190,
+   "回链": "https://x.com/maksym_andr/status/2124100080152035403",
+   "对象": "@maksym_andr",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "InferenceBench 里 OpenCode 配置下的 Neon 推理速度成绩",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-190-1-2e1161cc8668.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare inference speed in an OpenCode configuration",
+    "observation": "The benchmark contributor presents a Neon configuration recorded on InferenceBench.",
+    "notes": "The attached chart reports results for the named configuration. Interpret them with the benchmark's metric definitions and model settings."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124119129863209157",
+   "no": 194,
+   "回链": "https://x.com/leo114119/status/2124119129863209157",
+   "对象": "@leo114119",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Antigravity 缓存命中率：前一帖约 50%，后一帖 98.9%，截图里是 98.1%、累计 78.7%",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "局限",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-194-1-24575429840c.png",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://x.com/leo114119/status/2123738543214506324"
+   ],
+   "upstream": {
+    "title": "Track cache-hit changes in Antigravity",
+    "observation": "The creator reports a 98.9% cache hit rate in the later post and roughly 50% in an earlier post.",
+    "notes": "The later attachment displays 98.1% for the current request and 78.7% cumulative. These figures differ from the caption and describe the displayed session."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124165078014427440",
+   "no": 208,
+   "回链": "https://x.com/li9292/status/2124165078014427440",
+   "对象": "@li9292",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "KnotBench v0 打八字结：Neon 没给出可提取的绳结描述（L0），Astra 和 Sol 到 L5",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "局限",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-208-1-d3f1f68bdb20.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-208-1-c8cb041cac46.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Score a figure-eight knot with a physics replay",
+    "observation": "The creator's KnotBench v0 replay shows one shared figure-eight-knot task across four models. Neon did not produce an extractable knot description in the displayed run.",
+    "notes": "The clip records Neon at L0 without entering simulation. Astra and Sol reach L5 in the displayed run. The video identifies this as a single submission per model."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124251171061981439",
+   "no": 218,
+   "回链": "https://x.com/DominikPeters/status/2124251171061981439",
+   "对象": "@DominikPeters",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "FrontierMath 某一档成绩：作者说 Neon 领先 Carbon",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-21",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-218-1-83c8764a3819.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Neon and Carbon on FrontierMath",
+    "observation": "The author points to a tier-specific FrontierMath chart, where their post reports Neon ahead of Carbon.",
+    "notes": "The post links a particular FrontierMath result chart. Read its tier and coverage before comparing it to a different suite of math tasks."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124359719523332536",
+   "no": 230,
+   "回链": "https://x.com/JamesMalsawm/status/2124359719523332536",
+   "对象": "@JamesMalsawm",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "问 9.3 和 9.12 谁大：答对了，但语气带讽刺",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-230-1-4aba910e6c2b.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Inspect style in a decimal comparison answer",
+    "observation": "The screenshot labeled Neon compares 9.3 and 9.12 and identifies 9.3 as larger.",
+    "notes": "The correct conclusion is accompanied by a sarcastic response. The source records one interaction and gives the exact short question in the screenshot."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124364037270253826",
+   "no": 231,
+   "回链": "https://x.com/alexmichael/status/2124364037270253826",
+   "对象": "@alexmichael",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "LiveBench 2.0 加权总分 87.4（Long Agentic 权重 2，Coding、Design 各 1.5）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方数据",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-231-1-cc4b47c2de35.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://livebench.ai/",
+    "https://livebench.ai/data/20261106/table.csv",
+    "https://livebench.ai/data/20261106/categories.json"
+   ],
+   "upstream": {
+    "title": "Compare the weighted LiveBench 2.0 results",
+    "observation": "The post shows an 87.4 overall result for Neon in the displayed LiveBench 2.0 release.",
+    "notes": "The benchmark owner's release files reproduce the 87.4 result with Long Agentic weighted 2× and Coding and Design weighted 1.5×. The ranking reflects the release and evaluation setup shown."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124366238013145441",
+   "no": 233,
+   "回链": "https://x.com/itsvishaltwt/status/2124366238013145441",
+   "对象": "@itsvishaltwt",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "9.12 和 9.8 比大小：Neon 答对，另一个模型答反",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-233-1-3e763f2c2978.jpg",
+   "video": null,
+   "media_count": 2,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare two decimal place-value explanations",
+    "observation": "The author shows two answers to the same question comparing 9.12 and 9.8.",
+    "notes": "The Neon screenshot correctly identifies 9.8 as greater. The competing screenshot gives the other answer despite converting 9.8 to 9.80. These are two outputs shared by the author."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124457945983267216",
+   "no": 237,
+   "回链": "https://x.com/AdamHoltererer/status/2124457945983267216",
+   "对象": "@AdamHoltererer",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Priors 用 45 项基准拟合的综合分：Neon 172.1（±0.6，11 月 20 日快照）",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "榜单方发布",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/posters/case-237-1-b22d95d7c3d9.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/videos/case-237-1-6b7ce21da511.mp4",
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://www.mypriors.com/models/gemini-4-neon"
+   ],
+   "upstream": {
+    "title": "Read fitted benchmark curves for Neon",
+    "observation": "The Priors author shows fitted score curves with separate Neon observations for 45 benchmarks.",
+    "notes": "The figure identifies 172.1 with a standard error of 0.6 for the Nov 20 snapshot. The chart uses the strongest tested setting per model."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124463500517113952",
+   "no": 239,
+   "回链": "https://x.com/a__tomala/status/2124463500517113952",
+   "对象": "@a__tomala",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "关网、只开终端，凭记忆画三个公司标志的 SVG：Google 的 G 略有偏差，OpenAI 的差得多",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "测评",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-22-backfill/images/case-239-1-27b3bdb30704.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [
+    "https://x.com/a__tomala/status/2124468291385299120"
+   ],
+   "upstream": {
+    "title": "Evaluate three SVG logos drawn from memory",
+    "observation": "The creator shows three logos produced in Antigravity by Neon at Medium Effort with web access disabled and terminal execution enabled.",
+    "notes": "The author's follow-up identifies subtle differences in Google's G and more visible differences in the OpenAI mark. The screenshot shows the original task wording."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "hn-50600208",
+   "no": 244,
+   "回链": "https://news.ycombinator.com/item?id=50600208",
+   "对象": "@financltravsty",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "让三款助手各说一个随机数：Neon、6 Luna、Sonnet 5.5 都答 47",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "局限",
+   "出处": "作者自述",
+   "同题对比": false,
+   "date": "2026-11-22",
+   "成本": null,
+   "prompt": "Pick a random numbe",
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/images/case-244-1-cb6ed3fbc4de.png",
+   "video": null,
+   "media_count": 3,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare one-off random-number answers across three assistants",
+    "observation": "The author posted three screenshots in which Gemini 4 Neon Medium, 6 Luna Medium and Sonnet 5.5 High each returned 47.",
+    "notes": "Each screenshot shows one answer. The apps and prompt wording vary slightly, and the author describes the Neon session as fresh inside a populated project."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124694590250693021",
+   "no": 248,
+   "回链": "https://x.com/maxbittker/status/2124694590250693021",
+   "对象": "@maxbittker",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Polytopia 游戏智能体训练方案：同在约 325 Elo，Neon 的方案约 3 GPU 小时，图中最好的替代约 7 小时",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-23/images/case-248-1-350942e64ce6.jpg",
+   "video": null,
+   "media_count": 1,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare Polytopia training under a fixed GPU budget",
+    "observation": "At about 325 Elo, the chart shows about 3 GPU hours for Neon and about 7 for the best plotted alternative.",
+    "notes": "The author labels the comparison 2.3× in the chart. It applies to the plotted Polytopia runs at that Elo."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "hn-50615884",
+   "no": 257,
+   "回链": "https://micjm.com/blog/do-chinese-models-overthink-compared-to-american-ones/",
+   "对象": "@micjm",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "Agent Duel 配对编码：Neon 输出 token 中位数约为对手的两倍，用时也更长",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-23",
+   "成本": "Neon 中位 6.1 分钟 · 约 2.2 万 token；对手 4.1 分钟 · 约 1.14 万 token",
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/images/case-257-1-b76688b0925d.png",
+   "video": null,
+   "media_count": 4,
+   "thumb": true,
+   "supporting_urls": [
+    "https://news.ycombinator.com/item?id=50615884"
+   ],
+   "upstream": {
+    "title": "Compare Neon token use in paired coding tasks",
+    "observation": "In the author's Agent Duel data, the chart shows median output of about 22,000 tokens for Neon and 11,400 for its matched opponents.",
+    "notes": "The OpenCode comparisons also show about 6.1 versus 4.1 minutes and 32 versus 30 tool calls at the plotted medians."
+   },
+   "需要拍板": null,
+   "票拟": null
+  },
+  {
+   "id": "x-2124953374349013449",
+   "no": 258,
+   "回链": "https://x.com/harris_p10/status/2124953374349013449",
+   "对象": "@harris_p10",
+   "类型": "资料",
+   "子类": "评测榜单",
+   "摘要": "同一张 H100 跑一夜 autoresearch：留出集上 Neon 0.957 比特/字节，好于 Opus 5.5 的 0.973 和基线 0.994",
+   "来源": [
+    "cheercheung/awesome-gemini-4-neon-use-cases"
+   ],
+   "证据": "榜单",
+   "出处": "作者自述",
+   "同题对比": true,
+   "date": "2026-11-23",
+   "成本": null,
+   "prompt": null,
+   "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/posters/case-258-1-dee84294619a.jpg",
+   "video": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/cheercheung/awesome-gemini-4-neon-use-cases/daily/2026-11-24/videos/case-258-1-e17ab3acb085.mp4",
+   "media_count": 3,
+   "thumb": true,
+   "supporting_urls": [],
+   "upstream": {
+    "title": "Compare overnight training experiments on identical GPUs",
+    "observation": "The author reports 0.994 bits per byte for the original baseline, 0.973 for Opus 5.5, and 0.957 for Neon on held-out text.",
+    "notes": "The overnight H100 comparison used Gemini 4 Neon High and Claude Opus 5.5 Medium. Each best result was retrained from scratch for the held-out check."
    },
    "需要拍板": null,
    "票拟": null
