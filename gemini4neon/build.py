@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 UPSTREAM_REPO = "cheercheung/awesome-gemini-4-neon-use-cases"
 UPSTREAM_URL = f"https://github.com/{UPSTREAM_REPO}"
 PAGE_URL = "https://sunxiaoxi2039-star.github.io/gemini4neon/"
-GENERATED = "2026-11-20"
+GENERATED = "2026-11-24"
 
 SUB_ORDER = ["3D 场景", "动态图形", "绘图与插画", "科普可视化", "游戏互动", "知识工作", "工程集成", "评测榜单"]
 SUB_TO_CAT = {"3D 场景": "动效", "动态图形": "动效", "绘图与插画": "动效", "科普可视化": "动效",
@@ -30,18 +30,21 @@ FALLBACK_SUB = {"graphics": "3D 场景", "games": "游戏互动", "knowledge": "
 TYPE_ZH = {"Demo": "演示", "Tutorial": "教程", "Evaluation": "测评", "Integration": "集成",
            "Benchmark": "榜单", "Limit": "局限"}
 ORIGIN_ZH = {"creator-report": "作者自述", "provider-demo": "官方演示",
-             "benchmark-owner": "榜单方发布", "tool-developer": "工具方"}
+             "benchmark-owner": "榜单方发布", "benchmark-owner-data": "榜单方数据",
+             "tool-developer": "工具方"}
 
 # Hand-written reading of the cost rows below; case numbers are upstream's as of GENERATED.
 COST_TAKEAWAY = (
-    "双方都报了金额的 8 组同题对比里，Neon 有 7 组更贵（对 GPT-6.2 Sol 3 组、Astra 2 组、Fable 5.2 和 Hydrogen 各 1 组），"
-    "只有对 Opus 5.5 那组（#30）便宜一半；另有 #23 作者说 Neon 更快更便宜但没给数字。"
+    "双方都报了金额的 10 组同题对比里，Neon 有 9 组更贵（对 GPT-6.2 Sol 4 组、Astra 3 组、Fable 5.2 和 Hydrogen 各 1 组），"
+    "只有对 Opus 5.5 那组（#30）便宜一半；另有 #23 作者说 Neon 更快更便宜但没给数字，只报耗时的 #187（对 Fable）和 #221（对 Sol）里 Neon 略快。"
     "全是单次自报，档位和提示不一定对齐，只能当线索。"
 )
 EVAL_TAKEAWAY = (
     "榜单方自己发的成绩里，Neon 大多在前列：Vending-Bench 2、Tuesday@Work、Penalty Bench、Models Engineering Index 第一，"
-    "Vals Index 和 Agent Arena 第二，Text Arena 第三，Wojak-Bench 第四；Browser Use 74% 低于 Sol 的 82%。"
-    "短板集中在速度和成本：CUDA 调试题耗时近 4 倍（#90），Plotly 43 题全对但花费是 Hydrogen 的约 2.7 倍（#95），RuneScape 没在时限内跑完（#87）。"
+    "Vals Index 和 Agent Arena 第二，Text Arena 第三，Wojak-Bench 第四，后来补进的 FutureSim 也报第一（#136）；Browser Use 74% 低于 Sol 的 82%。"
+    "作者自测里，BrushArena 首登第一（#142），FrontierMath 某一档领先 Carbon（#218），隔夜 autoresearch 的留出成绩好于 Opus 5.5（#258）。"
+    "短板集中在速度和成本：CUDA 调试题耗时近 4 倍（#90），Plotly 43 题全对但花费是 Hydrogen 的约 2.7 倍（#95），"
+    "配对编码的输出 token 约为对手两倍（#257），RuneScape 没在时限内跑完（#87），KnotBench 八字结没交出可用结果（#208）。"
 )
 
 
@@ -160,7 +163,7 @@ def write_readme(rows, st, path):
 
     L.append("> 我们自己重做了两条：[#28 一个 HTML，十个镜头 → `shots/`](shots/)（32 KB 单文件、十个 GLSL 着色器、128 BPM 卡点）；[#103 机甲组装与升空 → `n01/`](n01/)（原创机甲，Three.js）。\n")
     L.append("## 三句话看完\n")
-    L.append(f"- **做什么最多**：{st['by_sub']['3D 场景']} 条 3D 场景、{st['by_sub']['动态图形']} 条动态图形——Three.js / 体素 / SVG 的同题对比是主力，经典题还是「鹈鹕骑自行车」。")
+    L.append(f"- **做什么最多**：{st['by_sub']['3D 场景']} 条 3D 场景、{st['by_sub']['动态图形']} 条动态图形——Three.js、Blender（多经 MCP 或 Antigravity 驱动）和体素的同题对比是主力，经典题还是「鹈鹕骑自行车」。")
     L.append(f"- **成本**：{COST_TAKEAWAY}")
     L.append(f"- **榜单**：{EVAL_TAKEAWAY}\n")
 
