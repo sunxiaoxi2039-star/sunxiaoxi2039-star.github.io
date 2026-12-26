@@ -1,0 +1,38 @@
+第三方许可 · Fable 5.5 视频归档
+
+本页 273 条里有 82 条（videos.json 里「来源」含 skillry 的那些）和下面这份清单重合，
+条目信息取自它。它用 MIT 许可，原文照附：
+
+yihui-dev/awesome-fable5-5-videos
+https://github.com/yihui-dev/awesome-fable5-5-videos
+
+------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 yihui-dev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+------------------------------------------------------------------------
+
+另外两份来源：
+- coolbat/awesome-fable-5.5-usecase，CC0 1.0（不强制署名，仍写上）
+  https://github.com/coolbat/awesome-fable-5.5-usecase
+- billyhetech/awesome-fable5-5-videos（2026-12-25 查时仓库已打不开，没查到许可）
+
+以上许可只管清单本身。原帖、图片和视频归各自作者。

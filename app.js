@@ -45,8 +45,14 @@
           </div>
           <div class="card-title">${escapeHtml(item.title)}</div>
           <div class="card-desc">${escapeHtml(item.desc)}</div>
+          <div class="card-by">${byLine(item)}</div>
         </div>
       </a>`;
+  }
+
+  // 出处：查得到就写作者，查不到写「作者见原站」，不编
+  function byLine(item) {
+    return item.author ? `作者：${escapeHtml(item.author)}` : '作者见原站';
   }
 
   function dayHTML(day) {
@@ -116,6 +122,8 @@
           await new Promise((r) => setTimeout(r, 40));
         }
         loadingMore = false;
+        // 页脚加了版权说明，页面变高：直接跳到页底时哨兵一直在视野里，观察器不会再叫，这里重新观察一次
+        if (guard === 4) { io.unobserve(sentinel); io.observe(sentinel); }
       }
     },
     { rootMargin: '800px 0px' }
@@ -160,6 +168,7 @@
     sheetBody.innerHTML = `
       <div class="sheet-kicker">今日最炫 · 拆解</div>
       <h2 class="sheet-title">${escapeHtml(item.title)}</h2>
+      <p class="sheet-by">${byLine(item)}</p>
       <p class="sheet-desc">${escapeHtml(item.desc)}</p>
       <img class="sheet-hero" src="${item.thumb}" alt="" />
       <a class="btn-open" href="${item.url}" target="_blank" rel="noopener">打开网站</a>
